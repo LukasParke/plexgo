@@ -251,6 +251,14 @@ const (
 func (e AllowCameraUpload) ToPointer() *AllowCameraUpload {
 	return &e
 }
+
+// AllowCameraUploadValues returns every known AllowCameraUpload value in schema order.
+func AllowCameraUploadValues() []AllowCameraUpload {
+	return []AllowCameraUpload{
+		AllowCameraUploadDisable,
+		AllowCameraUploadEnable,
+	}
+}
 func (e *AllowCameraUpload) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -277,6 +285,14 @@ const (
 
 func (e AllowChannels) ToPointer() *AllowChannels {
 	return &e
+}
+
+// AllowChannelsValues returns every known AllowChannels value in schema order.
+func AllowChannelsValues() []AllowChannels {
+	return []AllowChannels{
+		AllowChannelsDisable,
+		AllowChannelsEnable,
+	}
 }
 func (e *AllowChannels) UnmarshalJSON(data []byte) error {
 	var v int
@@ -305,6 +321,14 @@ const (
 func (e AllowSubtitleAdmin) ToPointer() *AllowSubtitleAdmin {
 	return &e
 }
+
+// AllowSubtitleAdminValues returns every known AllowSubtitleAdmin value in schema order.
+func AllowSubtitleAdminValues() []AllowSubtitleAdmin {
+	return []AllowSubtitleAdmin{
+		AllowSubtitleAdminDisable,
+		AllowSubtitleAdminEnable,
+	}
+}
 func (e *AllowSubtitleAdmin) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -331,6 +355,14 @@ const (
 
 func (e GetUsersAllowSync) ToPointer() *GetUsersAllowSync {
 	return &e
+}
+
+// GetUsersAllowSyncValues returns every known GetUsersAllowSync value in schema order.
+func GetUsersAllowSyncValues() []GetUsersAllowSync {
+	return []GetUsersAllowSync{
+		GetUsersAllowSyncDisable,
+		GetUsersAllowSyncEnable,
+	}
 }
 func (e *GetUsersAllowSync) UnmarshalJSON(data []byte) error {
 	var v int
@@ -359,6 +391,14 @@ const (
 func (e AllowTuners) ToPointer() *AllowTuners {
 	return &e
 }
+
+// AllowTunersValues returns every known AllowTuners value in schema order.
+func AllowTunersValues() []AllowTuners {
+	return []AllowTuners{
+		AllowTunersDisable,
+		AllowTunersEnable,
+	}
+}
 func (e *AllowTuners) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -385,6 +425,14 @@ const (
 
 func (e Home) ToPointer() *Home {
 	return &e
+}
+
+// HomeValues returns every known Home value in schema order.
+func HomeValues() []Home {
+	return []Home{
+		HomeDisable,
+		HomeEnable,
+	}
 }
 func (e *Home) UnmarshalJSON(data []byte) error {
 	var v int
@@ -413,6 +461,14 @@ const (
 func (e Protected) ToPointer() *Protected {
 	return &e
 }
+
+// ProtectedValues returns every known Protected value in schema order.
+func ProtectedValues() []Protected {
+	return []Protected{
+		ProtectedDisable,
+		ProtectedEnable,
+	}
+}
 func (e *Protected) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -439,6 +495,14 @@ const (
 
 func (e Restricted) ToPointer() *Restricted {
 	return &e
+}
+
+// RestrictedValues returns every known Restricted value in schema order.
+func RestrictedValues() []Restricted {
+	return []Restricted{
+		RestrictedDisable,
+		RestrictedEnable,
+	}
 }
 func (e *Restricted) UnmarshalJSON(data []byte) error {
 	var v int
@@ -467,6 +531,14 @@ const (
 func (e AllLibraries) ToPointer() *AllLibraries {
 	return &e
 }
+
+// AllLibrariesValues returns every known AllLibraries value in schema order.
+func AllLibrariesValues() []AllLibraries {
+	return []AllLibraries{
+		AllLibrariesDisable,
+		AllLibrariesEnable,
+	}
+}
 func (e *AllLibraries) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -494,6 +566,14 @@ const (
 func (e Owned) ToPointer() *Owned {
 	return &e
 }
+
+// OwnedValues returns every known Owned value in schema order.
+func OwnedValues() []Owned {
+	return []Owned{
+		OwnedDisable,
+		OwnedEnable,
+	}
+}
 func (e *Owned) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -520,6 +600,14 @@ const (
 
 func (e Pending) ToPointer() *Pending {
 	return &e
+}
+
+// PendingValues returns every known Pending value in schema order.
+func PendingValues() []Pending {
+	return []Pending{
+		PendingDisable,
+		PendingEnable,
+	}
 }
 func (e *Pending) UnmarshalJSON(data []byte) error {
 	var v int

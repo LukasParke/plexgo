@@ -18,6 +18,14 @@ const (
 func (e Format) ToPointer() *Format {
 	return &e
 }
+
+// FormatValues returns every known Format value in schema order.
+func FormatValues() []Format {
+	return []Format{
+		FormatJpg,
+		FormatPng,
+	}
+}
 func (e *Format) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -44,6 +52,14 @@ const (
 
 func (e Crop) ToPointer() *Crop {
 	return &e
+}
+
+// CropValues returns every known Crop value in schema order.
+func CropValues() []Crop {
+	return []Crop{
+		CropCenter,
+		CropTop,
+	}
 }
 func (e *Crop) UnmarshalJSON(data []byte) error {
 	var v string
@@ -72,6 +88,15 @@ const (
 
 func (e CompositeMedia) ToPointer() *CompositeMedia {
 	return &e
+}
+
+// CompositeMediaValues returns every known CompositeMedia value in schema order.
+func CompositeMediaValues() []CompositeMedia {
+	return []CompositeMedia{
+		CompositeMediaThumb,
+		CompositeMediaArt,
+		CompositeMediaBanner,
+	}
 }
 func (e *CompositeMedia) UnmarshalJSON(data []byte) error {
 	var v string

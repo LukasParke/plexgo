@@ -136,6 +136,15 @@ const (
 func (e QueryParamLocation) ToPointer() *QueryParamLocation {
 	return &e
 }
+
+// QueryParamLocationValues returns every known QueryParamLocation value in schema order.
+func QueryParamLocationValues() []QueryParamLocation {
+	return []QueryParamLocation{
+		QueryParamLocationLan,
+		QueryParamLocationWan,
+		QueryParamLocationCellular,
+	}
+}
 func (e *QueryParamLocation) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -165,6 +174,15 @@ const (
 
 func (e TranscodeSubtitlesQueryParamProtocol) ToPointer() *TranscodeSubtitlesQueryParamProtocol {
 	return &e
+}
+
+// TranscodeSubtitlesQueryParamProtocolValues returns every known TranscodeSubtitlesQueryParamProtocol value in schema order.
+func TranscodeSubtitlesQueryParamProtocolValues() []TranscodeSubtitlesQueryParamProtocol {
+	return []TranscodeSubtitlesQueryParamProtocol{
+		TranscodeSubtitlesQueryParamProtocolHTTP,
+		TranscodeSubtitlesQueryParamProtocolHls,
+		TranscodeSubtitlesQueryParamProtocolDash,
+	}
 }
 func (e *TranscodeSubtitlesQueryParamProtocol) UnmarshalJSON(data []byte) error {
 	var v string
@@ -199,6 +217,19 @@ const (
 
 func (e QueryParamSubtitles) ToPointer() *QueryParamSubtitles {
 	return &e
+}
+
+// QueryParamSubtitlesValues returns every known QueryParamSubtitles value in schema order.
+func QueryParamSubtitlesValues() []QueryParamSubtitles {
+	return []QueryParamSubtitles{
+		QueryParamSubtitlesAuto,
+		QueryParamSubtitlesBurn,
+		QueryParamSubtitlesNone,
+		QueryParamSubtitlesSidecar,
+		QueryParamSubtitlesEmbedded,
+		QueryParamSubtitlesSegmented,
+		QueryParamSubtitlesUnknown,
+	}
 }
 func (e *QueryParamSubtitles) UnmarshalJSON(data []byte) error {
 	var v string

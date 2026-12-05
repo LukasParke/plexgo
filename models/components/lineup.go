@@ -27,6 +27,18 @@ const (
 func (e LineupType) ToPointer() *LineupType {
 	return &e
 }
+
+// LineupTypeValues returns every known LineupType value in schema order.
+func LineupTypeValues() []LineupType {
+	return []LineupType{
+		LineupTypeMinus1,
+		LineupTypeZero,
+		LineupTypeOne,
+		LineupTypeTwo,
+		LineupTypeThree,
+		LineupTypeFour,
+	}
+}
 func (e *LineupType) UnmarshalJSON(data []byte) error {
 	var v int64
 	if err := json.Unmarshal(data, &v); err != nil {

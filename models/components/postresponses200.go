@@ -21,6 +21,17 @@ const (
 func (e PostResponses200Type) ToPointer() *PostResponses200Type {
 	return &e
 }
+
+// PostResponses200TypeValues returns every known PostResponses200Type value in schema order.
+func PostResponses200TypeValues() []PostResponses200Type {
+	return []PostResponses200Type{
+		PostResponses200TypeIntro,
+		PostResponses200TypeCommercial,
+		PostResponses200TypeBookmark,
+		PostResponses200TypeResume,
+		PostResponses200TypeCredit,
+	}
+}
 func (e *PostResponses200Type) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

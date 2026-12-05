@@ -135,6 +135,15 @@ const (
 func (e Action) ToPointer() *Action {
 	return &e
 }
+
+// ActionValues returns every known Action value in schema order.
+func ActionValues() []Action {
+	return []Action{
+		ActionReprocess,
+		ActionDisable,
+		ActionEnable,
+	}
+}
 func (e *Action) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

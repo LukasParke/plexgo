@@ -23,6 +23,20 @@ const (
 func (e MediaGrabOperationStatus) ToPointer() *MediaGrabOperationStatus {
 	return &e
 }
+
+// MediaGrabOperationStatusValues returns every known MediaGrabOperationStatus value in schema order.
+func MediaGrabOperationStatusValues() []MediaGrabOperationStatus {
+	return []MediaGrabOperationStatus{
+		MediaGrabOperationStatusInactive,
+		MediaGrabOperationStatusScheduled,
+		MediaGrabOperationStatusInprogress,
+		MediaGrabOperationStatusComplete,
+		MediaGrabOperationStatusCancelled,
+		MediaGrabOperationStatusError,
+		MediaGrabOperationStatusPostprocessing,
+		MediaGrabOperationStatusPaused,
+	}
+}
 func (e *MediaGrabOperationStatus) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

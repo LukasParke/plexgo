@@ -134,6 +134,13 @@ const (
 func (e PathParamIndex) ToPointer() *PathParamIndex {
 	return &e
 }
+
+// PathParamIndexValues returns every known PathParamIndex value in schema order.
+func PathParamIndexValues() []PathParamIndex {
+	return []PathParamIndex{
+		PathParamIndexSd,
+	}
+}
 func (e *PathParamIndex) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

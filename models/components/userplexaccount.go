@@ -20,6 +20,15 @@ const (
 func (e MailingListStatus) ToPointer() *MailingListStatus {
 	return &e
 }
+
+// MailingListStatusValues returns every known MailingListStatus value in schema order.
+func MailingListStatusValues() []MailingListStatus {
+	return []MailingListStatus{
+		MailingListStatusActive,
+		MailingListStatusUnsubscribed,
+		MailingListStatusRemoved,
+	}
+}
 func (e *MailingListStatus) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -47,6 +56,14 @@ const (
 
 func (e UserPlexAccountStatus) ToPointer() *UserPlexAccountStatus {
 	return &e
+}
+
+// UserPlexAccountStatusValues returns every known UserPlexAccountStatus value in schema order.
+func UserPlexAccountStatusValues() []UserPlexAccountStatus {
+	return []UserPlexAccountStatus{
+		UserPlexAccountStatusOnline,
+		UserPlexAccountStatusOffline,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -113,6 +130,14 @@ const (
 
 func (e UserPlexAccountSubscriptionStatus) ToPointer() *UserPlexAccountSubscriptionStatus {
 	return &e
+}
+
+// UserPlexAccountSubscriptionStatusValues returns every known UserPlexAccountSubscriptionStatus value in schema order.
+func UserPlexAccountSubscriptionStatusValues() []UserPlexAccountSubscriptionStatus {
+	return []UserPlexAccountSubscriptionStatus{
+		UserPlexAccountSubscriptionStatusInactive,
+		UserPlexAccountSubscriptionStatusActive,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -194,6 +219,14 @@ const (
 
 func (e UserPlexAccountSubscriptionsStatus) ToPointer() *UserPlexAccountSubscriptionsStatus {
 	return &e
+}
+
+// UserPlexAccountSubscriptionsStatusValues returns every known UserPlexAccountSubscriptionsStatus value in schema order.
+func UserPlexAccountSubscriptionsStatusValues() []UserPlexAccountSubscriptionsStatus {
+	return []UserPlexAccountSubscriptionsStatus{
+		UserPlexAccountSubscriptionsStatusInactive,
+		UserPlexAccountSubscriptionsStatusActive,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

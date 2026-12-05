@@ -28,6 +28,18 @@ const (
 func (e DownloadQueueItemStatus) ToPointer() *DownloadQueueItemStatus {
 	return &e
 }
+
+// DownloadQueueItemStatusValues returns every known DownloadQueueItemStatus value in schema order.
+func DownloadQueueItemStatusValues() []DownloadQueueItemStatus {
+	return []DownloadQueueItemStatus{
+		DownloadQueueItemStatusDeciding,
+		DownloadQueueItemStatusWaiting,
+		DownloadQueueItemStatusProcessing,
+		DownloadQueueItemStatusAvailable,
+		DownloadQueueItemStatusError,
+		DownloadQueueItemStatusExpired,
+	}
+}
 func (e *DownloadQueueItemStatus) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

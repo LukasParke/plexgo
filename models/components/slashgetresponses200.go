@@ -19,6 +19,14 @@ const (
 func (e SlashGetResponses200AllowSync2) ToPointer() *SlashGetResponses200AllowSync2 {
 	return &e
 }
+
+// SlashGetResponses200AllowSync2Values returns every known SlashGetResponses200AllowSync2 value in schema order.
+func SlashGetResponses200AllowSync2Values() []SlashGetResponses200AllowSync2 {
+	return []SlashGetResponses200AllowSync2{
+		SlashGetResponses200AllowSync2Zero,
+		SlashGetResponses200AllowSync2One,
+	}
+}
 func (e *SlashGetResponses200AllowSync2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

@@ -19,6 +19,14 @@ const (
 func (e AllowSync2) ToPointer() *AllowSync2 {
 	return &e
 }
+
+// AllowSync2Values returns every known AllowSync2 value in schema order.
+func AllowSync2Values() []AllowSync2 {
+	return []AllowSync2{
+		AllowSync2Zero,
+		AllowSync2One,
+	}
+}
 func (e *AllowSync2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

@@ -135,6 +135,15 @@ const (
 func (e QueryParamState) ToPointer() *QueryParamState {
 	return &e
 }
+
+// QueryParamStateValues returns every known QueryParamState value in schema order.
+func QueryParamStateValues() []QueryParamState {
+	return []QueryParamState{
+		QueryParamStatePlaying,
+		QueryParamStatePaused,
+		QueryParamStateStopped,
+	}
+}
 func (e *QueryParamState) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

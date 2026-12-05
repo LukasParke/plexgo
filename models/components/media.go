@@ -19,6 +19,14 @@ const (
 func (e Two) ToPointer() *Two {
 	return &e
 }
+
+// TwoValues returns every known Two value in schema order.
+func TwoValues() []Two {
+	return []Two{
+		TwoZero,
+		TwoOne,
+	}
+}
 func (e *Two) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -116,6 +124,14 @@ const (
 
 func (e OptimizedForStreaming) ToPointer() *OptimizedForStreaming {
 	return &e
+}
+
+// OptimizedForStreamingValues returns every known OptimizedForStreaming value in schema order.
+func OptimizedForStreamingValues() []OptimizedForStreaming {
+	return []OptimizedForStreaming{
+		OptimizedForStreamingZero,
+		OptimizedForStreamingOne,
+	}
 }
 func (e *OptimizedForStreaming) UnmarshalJSON(data []byte) error {
 	var v int

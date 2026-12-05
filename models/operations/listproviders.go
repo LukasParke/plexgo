@@ -46,6 +46,29 @@ const (
 func (e Key) ToPointer() *Key {
 	return &e
 }
+
+// KeyValues returns every known Key value in schema order.
+func KeyValues() []Key {
+	return []Key{
+		KeySearch,
+		KeyMetadata,
+		KeyContent,
+		KeyMatch,
+		KeyManage,
+		KeyTimeline,
+		KeyRate,
+		KeyPlayqueue,
+		KeyPlaylist,
+		KeySubscribe,
+		KeyPromoted,
+		KeyContinuewatching,
+		KeyCollection,
+		KeyActions,
+		KeyImagetranscoder,
+		KeyQueryParser,
+		KeyGrid,
+	}
+}
 func (e *Key) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

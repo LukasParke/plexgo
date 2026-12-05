@@ -265,6 +265,14 @@ const (
 func (e Two) ToPointer() *Two {
 	return &e
 }
+
+// TwoValues returns every known Two value in schema order.
+func TwoValues() []Two {
+	return []Two{
+		TwoZero,
+		TwoOne,
+	}
+}
 func (e *Two) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

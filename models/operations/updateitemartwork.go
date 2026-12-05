@@ -138,6 +138,18 @@ const (
 func (e PathParamElement) ToPointer() *PathParamElement {
 	return &e
 }
+
+// PathParamElementValues returns every known PathParamElement value in schema order.
+func PathParamElementValues() []PathParamElement {
+	return []PathParamElement{
+		PathParamElementThumb,
+		PathParamElementArt,
+		PathParamElementClearLogo,
+		PathParamElementBanner,
+		PathParamElementPoster,
+		PathParamElementTheme,
+	}
+}
 func (e *PathParamElement) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

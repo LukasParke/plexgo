@@ -35,6 +35,21 @@ const (
 func (e ReleaseState) ToPointer() *ReleaseState {
 	return &e
 }
+
+// ReleaseStateValues returns every known ReleaseState value in schema order.
+func ReleaseStateValues() []ReleaseState {
+	return []ReleaseState{
+		ReleaseStateAvailable,
+		ReleaseStateDownloading,
+		ReleaseStateDownloaded,
+		ReleaseStateInstalling,
+		ReleaseStateTonight,
+		ReleaseStateSkipped,
+		ReleaseStateError,
+		ReleaseStateNotify,
+		ReleaseStateDone,
+	}
+}
 func (e *ReleaseState) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

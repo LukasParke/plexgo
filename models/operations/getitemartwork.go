@@ -139,6 +139,18 @@ const (
 func (e GetItemArtworkPathParamElement) ToPointer() *GetItemArtworkPathParamElement {
 	return &e
 }
+
+// GetItemArtworkPathParamElementValues returns every known GetItemArtworkPathParamElement value in schema order.
+func GetItemArtworkPathParamElementValues() []GetItemArtworkPathParamElement {
+	return []GetItemArtworkPathParamElement{
+		GetItemArtworkPathParamElementThumb,
+		GetItemArtworkPathParamElementArt,
+		GetItemArtworkPathParamElementClearLogo,
+		GetItemArtworkPathParamElementBanner,
+		GetItemArtworkPathParamElementPoster,
+		GetItemArtworkPathParamElementTheme,
+	}
+}
 func (e *GetItemArtworkPathParamElement) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

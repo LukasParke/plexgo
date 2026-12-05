@@ -19,6 +19,15 @@ const (
 func (e CollectionMode) ToPointer() *CollectionMode {
 	return &e
 }
+
+// CollectionModeValues returns every known CollectionMode value in schema order.
+func CollectionModeValues() []CollectionMode {
+	return []CollectionMode{
+		CollectionModeDefault,
+		CollectionModeHideItems,
+		CollectionModeShowItems,
+	}
+}
 func (e *CollectionMode) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

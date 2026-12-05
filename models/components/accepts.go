@@ -17,6 +17,14 @@ const (
 func (e Accepts) ToPointer() *Accepts {
 	return &e
 }
+
+// AcceptsValues returns every known Accepts value in schema order.
+func AcceptsValues() []Accepts {
+	return []Accepts{
+		AcceptsApplicationJSON,
+		AcceptsApplicationXML,
+	}
+}
 func (e *Accepts) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

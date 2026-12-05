@@ -21,6 +21,15 @@ const (
 func (e PlaylistType) ToPointer() *PlaylistType {
 	return &e
 }
+
+// PlaylistTypeValues returns every known PlaylistType value in schema order.
+func PlaylistTypeValues() []PlaylistType {
+	return []PlaylistType{
+		PlaylistTypeAudio,
+		PlaylistTypeVideo,
+		PlaylistTypePhoto,
+	}
+}
 func (e *PlaylistType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -60,6 +69,14 @@ const (
 
 func (e MediaContainerWithPlaylistMetadataSkipChildren2) ToPointer() *MediaContainerWithPlaylistMetadataSkipChildren2 {
 	return &e
+}
+
+// MediaContainerWithPlaylistMetadataSkipChildren2Values returns every known MediaContainerWithPlaylistMetadataSkipChildren2 value in schema order.
+func MediaContainerWithPlaylistMetadataSkipChildren2Values() []MediaContainerWithPlaylistMetadataSkipChildren2 {
+	return []MediaContainerWithPlaylistMetadataSkipChildren2{
+		MediaContainerWithPlaylistMetadataSkipChildren2Zero,
+		MediaContainerWithPlaylistMetadataSkipChildren2One,
+	}
 }
 func (e *MediaContainerWithPlaylistMetadataSkipChildren2) UnmarshalJSON(data []byte) error {
 	var v string
@@ -158,6 +175,14 @@ const (
 func (e MediaContainerWithPlaylistMetadataSkipParent2) ToPointer() *MediaContainerWithPlaylistMetadataSkipParent2 {
 	return &e
 }
+
+// MediaContainerWithPlaylistMetadataSkipParent2Values returns every known MediaContainerWithPlaylistMetadataSkipParent2 value in schema order.
+func MediaContainerWithPlaylistMetadataSkipParent2Values() []MediaContainerWithPlaylistMetadataSkipParent2 {
+	return []MediaContainerWithPlaylistMetadataSkipParent2{
+		MediaContainerWithPlaylistMetadataSkipParent2Zero,
+		MediaContainerWithPlaylistMetadataSkipParent2One,
+	}
+}
 func (e *MediaContainerWithPlaylistMetadataSkipParent2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -243,6 +268,111 @@ func (u MediaContainerWithPlaylistMetadataSkipParent) MarshalJSON() ([]byte, err
 	}
 
 	return nil, errors.New("could not marshal union type MediaContainerWithPlaylistMetadataSkipParent: all fields are null")
+}
+
+type MediaContainerWithPlaylistMetadataUseOriginalTitle2 string
+
+const (
+	MediaContainerWithPlaylistMetadataUseOriginalTitle2Zero MediaContainerWithPlaylistMetadataUseOriginalTitle2 = "0"
+	MediaContainerWithPlaylistMetadataUseOriginalTitle2One  MediaContainerWithPlaylistMetadataUseOriginalTitle2 = "1"
+)
+
+func (e MediaContainerWithPlaylistMetadataUseOriginalTitle2) ToPointer() *MediaContainerWithPlaylistMetadataUseOriginalTitle2 {
+	return &e
+}
+
+// MediaContainerWithPlaylistMetadataUseOriginalTitle2Values returns every known MediaContainerWithPlaylistMetadataUseOriginalTitle2 value in schema order.
+func MediaContainerWithPlaylistMetadataUseOriginalTitle2Values() []MediaContainerWithPlaylistMetadataUseOriginalTitle2 {
+	return []MediaContainerWithPlaylistMetadataUseOriginalTitle2{
+		MediaContainerWithPlaylistMetadataUseOriginalTitle2Zero,
+		MediaContainerWithPlaylistMetadataUseOriginalTitle2One,
+	}
+}
+func (e *MediaContainerWithPlaylistMetadataUseOriginalTitle2) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "0":
+		fallthrough
+	case "1":
+		*e = MediaContainerWithPlaylistMetadataUseOriginalTitle2(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for MediaContainerWithPlaylistMetadataUseOriginalTitle2: %v", v)
+	}
+}
+
+type MediaContainerWithPlaylistMetadataUseOriginalTitleType string
+
+const (
+	MediaContainerWithPlaylistMetadataUseOriginalTitleTypeBoolean                                             MediaContainerWithPlaylistMetadataUseOriginalTitleType = "boolean"
+	MediaContainerWithPlaylistMetadataUseOriginalTitleTypeMediaContainerWithPlaylistMetadataUseOriginalTitle2 MediaContainerWithPlaylistMetadataUseOriginalTitleType = "MediaContainerWithPlaylistMetadata_useOriginalTitle_2"
+)
+
+// MediaContainerWithPlaylistMetadataUseOriginalTitle - Whether to display the original title. Plex may return a boolean or the string '0' (false) or '1' (true).
+type MediaContainerWithPlaylistMetadataUseOriginalTitle struct {
+	Boolean                                             *bool                                                `queryParam:"inline" union:"member"`
+	MediaContainerWithPlaylistMetadataUseOriginalTitle2 *MediaContainerWithPlaylistMetadataUseOriginalTitle2 `queryParam:"inline" union:"member"`
+
+	Type MediaContainerWithPlaylistMetadataUseOriginalTitleType
+}
+
+func CreateMediaContainerWithPlaylistMetadataUseOriginalTitleBoolean(boolean bool) MediaContainerWithPlaylistMetadataUseOriginalTitle {
+	typ := MediaContainerWithPlaylistMetadataUseOriginalTitleTypeBoolean
+
+	return MediaContainerWithPlaylistMetadataUseOriginalTitle{
+		Boolean: &boolean,
+		Type:    typ,
+	}
+}
+
+func CreateMediaContainerWithPlaylistMetadataUseOriginalTitleMediaContainerWithPlaylistMetadataUseOriginalTitle2(mediaContainerWithPlaylistMetadataUseOriginalTitle2 MediaContainerWithPlaylistMetadataUseOriginalTitle2) MediaContainerWithPlaylistMetadataUseOriginalTitle {
+	typ := MediaContainerWithPlaylistMetadataUseOriginalTitleTypeMediaContainerWithPlaylistMetadataUseOriginalTitle2
+
+	return MediaContainerWithPlaylistMetadataUseOriginalTitle{
+		MediaContainerWithPlaylistMetadataUseOriginalTitle2: &mediaContainerWithPlaylistMetadataUseOriginalTitle2,
+		Type: typ,
+	}
+}
+
+func (u *MediaContainerWithPlaylistMetadataUseOriginalTitle) UnmarshalJSON(data []byte) (err error) {
+	previous := *u
+	*u = MediaContainerWithPlaylistMetadataUseOriginalTitle{}
+	defer func() {
+		if err != nil {
+			*u = previous
+		}
+	}()
+
+	var boolean bool = false
+	if err := utils.UnmarshalJSON(data, &boolean, "", true, nil); err == nil {
+		u.Boolean = &boolean
+		u.Type = MediaContainerWithPlaylistMetadataUseOriginalTitleTypeBoolean
+		return nil
+	}
+
+	var mediaContainerWithPlaylistMetadataUseOriginalTitle2 MediaContainerWithPlaylistMetadataUseOriginalTitle2 = MediaContainerWithPlaylistMetadataUseOriginalTitle2("")
+	if err := utils.UnmarshalJSON(data, &mediaContainerWithPlaylistMetadataUseOriginalTitle2, "", true, nil); err == nil {
+		u.MediaContainerWithPlaylistMetadataUseOriginalTitle2 = &mediaContainerWithPlaylistMetadataUseOriginalTitle2
+		u.Type = MediaContainerWithPlaylistMetadataUseOriginalTitleTypeMediaContainerWithPlaylistMetadataUseOriginalTitle2
+		return nil
+	}
+
+	return fmt.Errorf("could not unmarshal `%s` into any supported union types for MediaContainerWithPlaylistMetadataUseOriginalTitle", string(data))
+}
+
+func (u MediaContainerWithPlaylistMetadataUseOriginalTitle) MarshalJSON() ([]byte, error) {
+	if u.Boolean != nil {
+		return utils.MarshalJSON(u.Boolean, "", true)
+	}
+
+	if u.MediaContainerWithPlaylistMetadataUseOriginalTitle2 != nil {
+		return utils.MarshalJSON(u.MediaContainerWithPlaylistMetadataUseOriginalTitle2, "", true)
+	}
+
+	return nil, errors.New("could not marshal union type MediaContainerWithPlaylistMetadataUseOriginalTitle: all fields are null")
 }
 
 // MediaContainerWithPlaylistMetadataMetadata - Items in a library are referred to as "metadata items." These metadata items are distinct from "media items" which represent actual instances of media that can be consumed. Consider a TV library that has a single video file in it for a particular episode of a show. The library has a single media item, but it has three metadata items: one for the show, one for the season, and one for the episode. Consider a movie library that has two video files in it: the same movie, but two different resolutions. The library has a single metadata item for the movie, but that metadata item has two media items, one for each resolution. Additionally a "media item" will have one or more "media parts" where the the parts are intended to be watched together, such as a CD1 and CD2 parts of the same movie.
@@ -411,8 +541,8 @@ type MediaContainerWithPlaylistMetadataMetadata struct {
 	TitleSort *string `json:"titleSort,omitempty"`
 	// In units of seconds since the epoch, returns the time at which the item was last changed (e.g. had its metadata updated).
 	UpdatedAt *int64 `json:"updatedAt,omitempty"`
-	// Whether to display the original title.
-	UseOriginalTitle *bool `json:"useOriginalTitle,omitempty"`
+	// Whether to display the original title. Plex may return a boolean or the string '0' (false) or '1' (true).
+	UseOriginalTitle *MediaContainerWithPlaylistMetadataUseOriginalTitle `json:"useOriginalTitle,omitempty"`
 	// When the user has rated an item, this contains the user rating
 	UserRating *float32 `json:"userRating,omitempty"`
 	// When a users has completed watched or listened to an item, this attribute contains the number of consumptions.
@@ -1026,7 +1156,7 @@ func (m *MediaContainerWithPlaylistMetadataMetadata) GetUpdatedAt() *int64 {
 	return m.UpdatedAt
 }
 
-func (m *MediaContainerWithPlaylistMetadataMetadata) GetUseOriginalTitle() *bool {
+func (m *MediaContainerWithPlaylistMetadataMetadata) GetUseOriginalTitle() *MediaContainerWithPlaylistMetadataUseOriginalTitle {
 	if m == nil {
 		return nil
 	}

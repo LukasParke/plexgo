@@ -24,6 +24,16 @@ const (
 func (e HomeVisibility) ToPointer() *HomeVisibility {
 	return &e
 }
+
+// HomeVisibilityValues returns every known HomeVisibility value in schema order.
+func HomeVisibilityValues() []HomeVisibility {
+	return []HomeVisibility{
+		HomeVisibilityAll,
+		HomeVisibilityNone,
+		HomeVisibilityAdmin,
+		HomeVisibilityShared,
+	}
+}
 func (e *HomeVisibility) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -60,6 +70,16 @@ const (
 
 func (e RecommendationsVisibility) ToPointer() *RecommendationsVisibility {
 	return &e
+}
+
+// RecommendationsVisibilityValues returns every known RecommendationsVisibility value in schema order.
+func RecommendationsVisibilityValues() []RecommendationsVisibility {
+	return []RecommendationsVisibility{
+		RecommendationsVisibilityAll,
+		RecommendationsVisibilityNone,
+		RecommendationsVisibilityAdmin,
+		RecommendationsVisibilityShared,
+	}
 }
 func (e *RecommendationsVisibility) UnmarshalJSON(data []byte) error {
 	var v string

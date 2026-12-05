@@ -137,6 +137,16 @@ const (
 func (e Format) ToPointer() *Format {
 	return &e
 }
+
+// FormatValues returns every known Format value in schema order.
+func FormatValues() []Format {
+	return []Format{
+		FormatJpg,
+		FormatJpeg,
+		FormatPng,
+		FormatPpm,
+	}
+}
 func (e *Format) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -175,6 +185,16 @@ const (
 
 func (e ChromaSubsampling) ToPointer() *ChromaSubsampling {
 	return &e
+}
+
+// ChromaSubsamplingValues returns every known ChromaSubsampling value in schema order.
+func ChromaSubsamplingValues() []ChromaSubsampling {
+	return []ChromaSubsampling{
+		ChromaSubsamplingZero,
+		ChromaSubsamplingOne,
+		ChromaSubsamplingTwo,
+		ChromaSubsamplingThree,
+	}
 }
 func (e *ChromaSubsampling) UnmarshalJSON(data []byte) error {
 	var v int64

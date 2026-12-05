@@ -144,6 +144,14 @@ const (
 func (e QueryParamScope) ToPointer() *QueryParamScope {
 	return &e
 }
+
+// QueryParamScopeValues returns every known QueryParamScope value in schema order.
+func QueryParamScopeValues() []QueryParamScope {
+	return []QueryParamScope{
+		QueryParamScopeAll,
+		QueryParamScopeCount,
+	}
+}
 func (e *QueryParamScope) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

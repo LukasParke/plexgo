@@ -51,6 +51,20 @@ const (
 func (e Event) ToPointer() *Event {
 	return &e
 }
+
+// EventValues returns every known Event value in schema order.
+func EventValues() []Event {
+	return []Event{
+		EventMediaPlay,
+		EventMediaPause,
+		EventMediaResume,
+		EventMediaStop,
+		EventMediaScrobble,
+		EventMediaRate,
+		EventLibraryNew,
+		EventLibraryOnDeck,
+	}
+}
 func (e *Event) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

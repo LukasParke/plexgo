@@ -135,6 +135,15 @@ const (
 func (e PlaylistType) ToPointer() *PlaylistType {
 	return &e
 }
+
+// PlaylistTypeValues returns every known PlaylistType value in schema order.
+func PlaylistTypeValues() []PlaylistType {
+	return []PlaylistType{
+		PlaylistTypeAudio,
+		PlaylistTypeVideo,
+		PlaylistTypePhoto,
+	}
+}
 func (e *PlaylistType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

@@ -70,6 +70,14 @@ const (
 func (e SortDefault) ToPointer() *SortDefault {
 	return &e
 }
+
+// SortDefaultValues returns every known SortDefault value in schema order.
+func SortDefaultValues() []SortDefault {
+	return []SortDefault{
+		SortDefaultAsc,
+		SortDefaultDesc,
+	}
+}
 func (e *SortDefault) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -96,6 +104,14 @@ const (
 
 func (e DefaultDirection) ToPointer() *DefaultDirection {
 	return &e
+}
+
+// DefaultDirectionValues returns every known DefaultDirection value in schema order.
+func DefaultDirectionValues() []DefaultDirection {
+	return []DefaultDirection{
+		DefaultDirectionAsc,
+		DefaultDirectionDesc,
+	}
 }
 func (e *DefaultDirection) UnmarshalJSON(data []byte) error {
 	var v string

@@ -1,34 +1,34 @@
 lockVersion: 2.0.0
 id: dfa99515-01c0-42eb-9be5-ee212fd03eb3
 management:
-  docChecksum: 4b535643b6ff4e822193d73d0ffc5003
+  docChecksum: 881f483ffd4186591d4cfe1fb4b9c406
   docVersion: 1.1.1
-  speakeasyVersion: 1.802.0
-  generationVersion: 2.948.4
-  releaseVersion: 0.30.2
-  configChecksum: 68b661bba4bc02ba8d8466b35cfe9343
+  speakeasyVersion: 1.813.4
+  generationVersion: 2.969.7
+  releaseVersion: 0.30.3
+  configChecksum: 8fb7ea172e5c7c287da3898325ff083a
   repoURL: https://github.com/LukasParke/plexgo.git
   repoSubDirectory: .
   installationURL: https://github.com/LukasParke/plexgo
   published: true
 persistentEdits:
-  generation_id: 6f5ca30e-e644-49f9-8027-ee367796a222
-  pristine_commit_hash: 05057c48908f215e91d5ba8d9710b191c458b5ea
-  pristine_tree_hash: a7466d9a984fa94c1aa2439d11dda8593b834791
+  generation_id: 72d5f189-b070-477e-a373-1edf5f404cbc
+  pristine_commit_hash: 4a9c75e0d2ae53db25d9f4e768d85062f02d9847
+  pristine_tree_hash: b4f935589ca44ac240802e970f8e2a5748b2be34
 features:
   go:
     acceptHeaders: 2.81.2
     additionalDependencies: 0.1.0
     additionalProperties: 0.1.3
-    constsAndDefaults: 0.1.14
-    core: 3.16.1
+    constsAndDefaults: 0.1.16
+    core: 3.16.7
     deepObjectParams: 0.1.1
     defaultEnabledRetries: 0.2.0
     deprecations: 2.81.3
     downloadStreams: 0.1.3
-    enums: 2.82.2
+    enums: 2.82.3
     envVarSecurityUsage: 0.3.2
-    errors: 2.83.3
+    errors: 2.83.5
     examples: 2.81.7
     flattening: 2.81.2
     globalSecurity: 2.82.15
@@ -41,11 +41,11 @@ features:
     methodServerURLs: 2.82.2
     nameOverrides: 2.81.4
     nullables: 0.2.2
-    openEnums: 0.1.0
-    responseFormat: 0.1.2
+    openEnums: 0.1.1
+    responseFormat: 0.1.3
     retries: 2.84.6
     sdkHooks: 0.3.1
-    unions: 2.87.12
+    unions: 2.87.14
     uploadStreams: 0.1.0
 trackedFiles:
   .gitattributes:
@@ -386,8 +386,8 @@ trackedFiles:
     pristine_git_object: 4f8744f170603f1e4ebd21791d763cf21efbc624
   docs/models/components/items.md:
     id: 88ffcd973b51
-    last_write_checksum: sha1:b086a1c1378f92ea05a043249ca611db2221109f
-    pristine_git_object: 496720f9b88e01f878d15aac07f57ae071297765
+    last_write_checksum: sha1:fc1c9bf11026010f554344fced88a0e4ce35ff38
+    pristine_git_object: d731a014247ecf3a25fb86323a69c17bc3c8fc20
   docs/models/components/itemsguids.md:
     id: 593b3339f60b
     last_write_checksum: sha1:55d4ff83cd7e1cf496af118b599505d5ed262fed
@@ -408,6 +408,14 @@ trackedFiles:
     id: 5398d0f8fc48
     last_write_checksum: sha1:40fedc1b4df23581bbefdcf4c1e36ead7be20f9b
     pristine_git_object: eb2a94c6ba756680731ddf3774cba653b80436e9
+  docs/models/components/itemsuseoriginaltitle.md:
+    id: 9f0d03a8bb0b
+    last_write_checksum: sha1:9e603de7002e60725ab27bab6c96abfc15ec7c18
+    pristine_git_object: 7821bbe773d4ca780ed36e4b6553b4cdc336e3a9
+  docs/models/components/itemsuseoriginaltitle2.md:
+    id: 596525ab9fae
+    last_write_checksum: sha1:d4240dff4e10ef9824e343f9b7c6dd209e689dfc
+    pristine_git_object: 65cf3ac5e65885e6fdbbe801613cc58892a810f6
   docs/models/components/jwk.md:
     id: 32cde98a1cec
     last_write_checksum: sha1:c89d272413e0d6afb39e01944bb7d38277370a06
@@ -546,8 +554,8 @@ trackedFiles:
     pristine_git_object: a9df26a0c531b6e3ab5c2050a17cc453a532819f
   docs/models/components/mediacontainerwithdecisionmetadata.md:
     id: ad27e0e2a4aa
-    last_write_checksum: sha1:d061e48360428948ce93436480ac8024f599d7ed
-    pristine_git_object: d7d2a0c6b892448b86fae92f3f0dd9b75ef05e97
+    last_write_checksum: sha1:a5da10db5acc9d188c040a57aa6c82cc7d8b34d0
+    pristine_git_object: d64d1c9d74032c9cb1c3732a94be17de88cda34e
   docs/models/components/mediacontainerwithdecisionoptimizedforstreaming.md:
     id: 529dd531da32
     last_write_checksum: sha1:c7e68f6944cab474fc7495c0b4a4f9c7eedec621
@@ -608,6 +616,14 @@ trackedFiles:
     id: b3fc7e5fbeb3
     last_write_checksum: sha1:0abed74b863420f13a9a5e3a6a7262c195f189e4
     pristine_git_object: c8116a7c0ff5fd40ad41c6fea35839d3b6174cc1
+  docs/models/components/mediacontainerwithdecisionuseoriginaltitle.md:
+    id: 4edc2caaf025
+    last_write_checksum: sha1:d35e7fbd3d6429776b16cdd91f97db437027b312
+    pristine_git_object: 6512ca1fba1bfe122d868f2f89ce6ba3ac6553f9
+  docs/models/components/mediacontainerwithdecisionuseoriginaltitle2.md:
+    id: b7bbd9ab9927
+    last_write_checksum: sha1:5fe9b15564d8c30476ee40959d9ac85845f2f929
+    pristine_git_object: ac18735e392b55a875edef1a87ed0d588dc74f4d
   docs/models/components/mediacontainerwithdevice.md:
     id: 68b43a67b430
     last_write_checksum: sha1:ccfb6aa2f1dc709f4fde0529f8f907cf605aa399
@@ -692,6 +708,14 @@ trackedFiles:
     id: c92f22f90c1a
     last_write_checksum: sha1:01b97427a33a3ed757a569f0c64dd740b6768fc0
     pristine_git_object: 6a40ece43a5405200b57a551469b0f230520a4ba
+  docs/models/components/mediacontainerwithnestedmetadatauseoriginaltitle.md:
+    id: 37d2199c9895
+    last_write_checksum: sha1:bc6f6a72dfb0ea2319cb201d01444067b5a3c1d3
+    pristine_git_object: 6bfe52b8216a68d0defe236aa416fe5ac291cdbc
+  docs/models/components/mediacontainerwithnestedmetadatauseoriginaltitle2.md:
+    id: c1e00be4ddaa
+    last_write_checksum: sha1:7b790fff7ce8ad236d4c80714b79e3cf0cf44e19
+    pristine_git_object: 5826bf9a48372b83ce2e498faa058d1a6c422c90
   docs/models/components/mediacontainerwithplaylistmetadata.md:
     id: 9e63100529ad
     last_write_checksum: sha1:56dc7281c58222bbdaa3ab245cffd3eae993c605
@@ -706,8 +730,8 @@ trackedFiles:
     pristine_git_object: f7f8224efebcb61455b4d4414ef7ccbc346184bf
   docs/models/components/mediacontainerwithplaylistmetadatametadata.md:
     id: 48624e3cddfa
-    last_write_checksum: sha1:a96055bf4b643f1273b428012faaf45a3df5f6d6
-    pristine_git_object: 767fde0890e2c90c1c7703822bd7a88113f9e791
+    last_write_checksum: sha1:913937d154a976e7472d3fe7d7644d6580c37eb9
+    pristine_git_object: cafadb32555944c742c378ee9b0a5b6e21933fb7
   docs/models/components/mediacontainerwithplaylistmetadataskipchildren.md:
     id: a1006526080e
     last_write_checksum: sha1:67ee2c657d1d30abf3fafe2f9546045d26739bb9
@@ -724,6 +748,14 @@ trackedFiles:
     id: 6c927e37812f
     last_write_checksum: sha1:ecc2295457c8f00428c0469e883fe507abd1f9fd
     pristine_git_object: cd38b40b625429c01d68ba1fc0627a049c19a5dd
+  docs/models/components/mediacontainerwithplaylistmetadatauseoriginaltitle.md:
+    id: aa39e147d2b9
+    last_write_checksum: sha1:a7abd6b9f62a6835035f091f1e597b631fe9eaa9
+    pristine_git_object: ff362b43f019fabcc1c51b0b8f1f549aded17b25
+  docs/models/components/mediacontainerwithplaylistmetadatauseoriginaltitle2.md:
+    id: 0fe7576f9f61
+    last_write_checksum: sha1:1d062097fddbca3a499d74607f2875318d6d477b
+    pristine_git_object: 6454c95b2a2aa98e027077877889c6af2b163ddc
   docs/models/components/mediacontainerwithplayqueue.md:
     id: e3e3cc808c6c
     last_write_checksum: sha1:90ffbc375919f2ce09f4c66a380b1ecfbc7c50d4
@@ -802,12 +834,12 @@ trackedFiles:
     pristine_git_object: 4210c9950e8492cc2bbf9f56a45617d4f7dc7068
   docs/models/components/metadata.md:
     id: 06867fa888c8
-    last_write_checksum: sha1:bd4177487b61fdbd57bbf902b6e283e08285f507
-    pristine_git_object: 472b3c3dd3862a6dfb38f01bc5826dcfc2d77952
+    last_write_checksum: sha1:60045ce86cd8c641561d178766bbd03fc758383e
+    pristine_git_object: bdc285d57c8767c28d07ee46a5142449205171b3
   docs/models/components/metadataitem.md:
     id: 7e4e9cf7db57
-    last_write_checksum: sha1:13bc3acd53b065c484b5818779acb9039064cef9
-    pristine_git_object: 84295e1cf564a11e720cea72bbc1e8c16017c621
+    last_write_checksum: sha1:c276b1f5425b6c03371d671fd3562b856968e278
+    pristine_git_object: e48dc20e0f1057e513f04c8491fdfa495fad0c44
   docs/models/components/notificationcontainer.md:
     id: 61b0f18fa5ab
     last_write_checksum: sha1:af5f017b54908ab66f7d25c1288fc05337586d89
@@ -1096,6 +1128,14 @@ trackedFiles:
     id: eef0be53ca92
     last_write_checksum: sha1:064463ccc8f0ad589abb975d496efad7ff3a1fc5
     pristine_git_object: b88bf5b6b3a8dc9bda8bfd92d97c801705370d4f
+  docs/models/components/useoriginaltitle.md:
+    id: 92baa640bf8f
+    last_write_checksum: sha1:3247f9389eb48e64c69d3e550d6acd54c0ef887c
+    pristine_git_object: 3ae467b4a47d6f2383a71e3d5c61e48852a6e1fd
+  docs/models/components/useoriginaltitle2.md:
+    id: c97c20b7724f
+    last_write_checksum: sha1:64bc6eba1bed92fe982962a8fffbeb2ac7008ab7
+    pristine_git_object: f60a1699dae8734f27a5c952fa6e22501d272003
   docs/models/components/user.md:
     id: 9615438c874c
     last_write_checksum: sha1:cdbc4c1ba176f8a44ce46c886bf50750266e6e1d
@@ -3618,8 +3658,8 @@ trackedFiles:
     pristine_git_object: 30fe11f1b608507f24f3557a2fe7c521b592b58a
   docs/models/operations/getplaylistgeneratoritemsmetadata.md:
     id: 0cd744dc7ddd
-    last_write_checksum: sha1:c4f0a7d7c8b25d4ef085b55a4ef46e3220223f55
-    pristine_git_object: c110f6e3331119cf4b2544b14e8fa25497b381bd
+    last_write_checksum: sha1:73662672ca2b24696c0a435517346bff8fd17ab4
+    pristine_git_object: 8db2d85a51802325884a6ce2d9b06176ba84697f
   docs/models/operations/getplaylistgeneratoritemsrequest.md:
     id: dbf77c1a41f8
     last_write_checksum: sha1:52f3c5e777023123eb89d3842d5ef9b2be4afc70
@@ -3648,6 +3688,14 @@ trackedFiles:
     id: 7157021de1e7
     last_write_checksum: sha1:c8cddd07775bff4798893b9813d42f4839b69f85
     pristine_git_object: 99b6dba3c3796d6c14c9a39e18a04e22f201967e
+  docs/models/operations/getplaylistgeneratoritemsuseoriginaltitle.md:
+    id: 68eb337b2d52
+    last_write_checksum: sha1:99b84a1c85b9fa753471aba06d9353d0da0cb1bf
+    pristine_git_object: 3fb3c3f8f3635f0e8e76bf7079ac1749d4fe8c01
+  docs/models/operations/getplaylistgeneratoritemsuseoriginaltitle2.md:
+    id: 1881b8106a27
+    last_write_checksum: sha1:42e03f87795eb89d1cab6d37a5712df199d7e2a6
+    pristine_git_object: 43a948ab58ac2b9c3682a2b1731cca176f560252
   docs/models/operations/getplaylistgeneratorlocation.md:
     id: 94b36581a4f2
     last_write_checksum: sha1:1907ec00a72469a30a45ebdcabb737d78727ed93
@@ -4990,8 +5038,8 @@ trackedFiles:
     pristine_git_object: 5de0e6e418880fdd2f84949ec9f1f752eb62f676
   docs/models/operations/metadata.md:
     id: 4c22404ca93c
-    last_write_checksum: sha1:1d3276bfaa98686f54fa77fe1ece77f0cbef45d1
-    pristine_git_object: 08c010a6cfb4efeb306a918dc720d3184823e56c
+    last_write_checksum: sha1:a34a3761a567d4f6274fb6d1e3d6c2a35ee08a9c
+    pristine_git_object: 4fff3c84d0ee1936e67b51dae07e1b112b6685ee
   docs/models/operations/modifydeviceglobals.md:
     id: 29c22800e2f7
     last_write_checksum: sha1:038ad3492c63af776d4763d2f17b0c83b83e48a1
@@ -6580,6 +6628,14 @@ trackedFiles:
     id: f6779aa0c455
     last_write_checksum: sha1:e863125e4900b1f8413d72a79e9569f61e8982cd
     pristine_git_object: 4f8c6f54524ccea33eb3f4394aec08fcd63afe3c
+  docs/models/operations/useoriginaltitle.md:
+    id: d5259e8fd242
+    last_write_checksum: sha1:e09a6c65a4651dcb105e8adfdd6302345f1c4cb3
+    pristine_git_object: ac7cea9fae3bade542ceaf82ed66078241d97837
+  docs/models/operations/useoriginaltitle2.md:
+    id: 8eb34746b0f0
+    last_write_checksum: sha1:ea6f60cd0a980b967941ff2791e080efc40cee26
+    pristine_git_object: 4df6018209393e1d88af2b17726960d4fe87c2e8
   docs/models/operations/user.md:
     id: 11e33f99f19d
     last_write_checksum: sha1:186383290c3706ee97d1b9b5c696d41eaf9a233b
@@ -6794,8 +6850,8 @@ trackedFiles:
     pristine_git_object: 421d4aa4e055eb56112869518ae187e9a9184980
   go.mod:
     id: c47645c391ad
-    last_write_checksum: sha1:e61c97a88bbfb877eede86a673461f7f34b22e55
-    pristine_git_object: 5e5b83dd4a477072ea70ffeaa6831d84cdb336ed
+    last_write_checksum: sha1:09b50bf0c04d3623905379168f5ab4e5fa48096f
+    pristine_git_object: 2404b224b41dc8a1ce091849191cd0b629c96b4a
   hubs.go:
     id: 0a99b6c9b587
     last_write_checksum: sha1:1ba8506cba3cf2293920fb54a7039070fa55db52
@@ -6830,12 +6886,12 @@ trackedFiles:
     pristine_git_object: 918aa5faa7c093bf9c3fdb4d3397085663bc15ab
   internal/utils/json.go:
     id: ad03e3c502d8
-    last_write_checksum: sha1:c387d66f8f2673cd7e33f01ff85cd0714bbcd276
-    pristine_git_object: 42e1a615ecb46f64aa5d97014f84fd3bd7213c55
+    last_write_checksum: sha1:9ebe2abbaec48856ae371b06a96ef6e07c44ebbd
+    pristine_git_object: c3aca7e1509273a75b2804ecdc12d90a06124016
   internal/utils/pathparams.go:
     id: 1f3e0c30fd90
-    last_write_checksum: sha1:af600849e591a370c40f7ed25630fd13c4f8723c
-    pristine_git_object: 2afea24be6dfb63f36cf19033bf1d479251cffbd
+    last_write_checksum: sha1:a9a872ba065c6ce3dcc0fc8c130bd89c6cf54362
+    pristine_git_object: aead75c4c1363fd1aa4ae74539e44eb1fef00946
   internal/utils/queryparams.go:
     id: e7f604e65a58
     last_write_checksum: sha1:c61c68d6b514c01b844596bcfd18384ae3eb5535
@@ -6886,8 +6942,8 @@ trackedFiles:
     pristine_git_object: a2a5ec1dd9d50179aceab310f4e90b5aba68b6be
   models/components/accepts.go:
     id: 14dd5c519981
-    last_write_checksum: sha1:511c0f8df930f7405790ae1a04200569119bbd87
-    pristine_git_object: 5ac04dd04d253a63eb6fe94b6bf1257214d00abb
+    last_write_checksum: sha1:2ea9d27da754c1d44125b34bd80663cad896fcf3
+    pristine_git_object: 2079799a11dc0f0e07d74779bb0a556ba159c34c
   models/components/activity.go:
     id: 07e39884b96a
     last_write_checksum: sha1:b75b330f7a20f63f502b4266c547de165e5f4649
@@ -6898,12 +6954,12 @@ trackedFiles:
     pristine_git_object: 848042393aa16896285cf099ae9c3b317361c442
   models/components/advancedsubtitles.go:
     id: 4de2b964ec3b
-    last_write_checksum: sha1:1e31fe22410e8fd9e6655ab435e7653f43968d8d
-    pristine_git_object: d0c8a9e137275f0faf83c8cfb87459ea6479baa7
+    last_write_checksum: sha1:ebcd1f37f3812c0f11ba16582c2be71be4a4eb41
+    pristine_git_object: 5dde755c8cec049d1aad2deaed949ef888102715
   models/components/allowsync.go:
     id: 7e2fe62ef899
-    last_write_checksum: sha1:6e0c3490d6f17329469f9a2ca4958d87126b7e87
-    pristine_git_object: f2ff33b849aee04da0f2643e45e813642616a5a9
+    last_write_checksum: sha1:6556be9f4acb9bb9aba58f2f5c9c30e56b837cee
+    pristine_git_object: 8f7dcc7cf4bf3b9ba011ee68c657965882937fe3
   models/components/authkeysresponse.go:
     id: e3759d1fbf8a
     last_write_checksum: sha1:776a1ad67c653ae52226c45c43a18c288af5a208
@@ -6922,8 +6978,8 @@ trackedFiles:
     pristine_git_object: d22968f7ed4ca55c1a0a31eb35695827e1d9644a
   models/components/boolint.go:
     id: f85ceb9b05f7
-    last_write_checksum: sha1:d1e2ebec7fe8097443c1c6e77221ca50c2669e80
-    pristine_git_object: 792da324db37cda15777f165997bed1923297ce6
+    last_write_checksum: sha1:50f7a37c229a479fb010bc22910e231dbfbada27
+    pristine_git_object: ac12b3fca05299cfa69e12f1aef0436ec91d0f8a
   models/components/butlertask.go:
     id: 3287ca5a2364
     last_write_checksum: sha1:3b2447f03e52dce7aa8e87881fcf6b3af4d4f573
@@ -6950,12 +7006,12 @@ trackedFiles:
     pristine_git_object: fa47ba8a4e9a1c73aeeda587ee46f3738ee1f3a2
   models/components/collection.go:
     id: 5edd73b30318
-    last_write_checksum: sha1:f2b1010615b0bffead2af64298210dbfb71a345a
-    pristine_git_object: e11119e54dec206b362e03ab6077bbf4f2a8eb8a
+    last_write_checksum: sha1:6cf5171fa98adb544346f00a0c0234b3b6e53279
+    pristine_git_object: ae21b572d7643c234301bdfa69f758da564d9de6
   models/components/composite.go:
     id: 96f7509d351f
-    last_write_checksum: sha1:14e93ef08209f5d2b934d3bf7adab9a9e9b42260
-    pristine_git_object: 8dee57bef700554e42ecbe02488b3a71661eb49b
+    last_write_checksum: sha1:5a730c053804660255e954599f629193854f5232
+    pristine_git_object: a632d9de97d7a799067cc010b6a770ddefbb68e7
   models/components/connection.go:
     id: ec3cda6288e4
     last_write_checksum: sha1:dda506970cd7b5d6747e4a8da8c30fd2c485810b
@@ -6982,12 +7038,12 @@ trackedFiles:
     pristine_git_object: 653f2092e2b9fe72f1bd75689517da62a14953e0
   models/components/downloadqueue.go:
     id: dfe16a1df51a
-    last_write_checksum: sha1:eabab2c05cd48fcf9b99010affa8c0cb985d537c
-    pristine_git_object: cb57423df65ec6505400e6bf0ee12b0663070ce1
+    last_write_checksum: sha1:865fa8f526c2ab05fceda87b0514bfbcf6427aec
+    pristine_git_object: d9268bfe3b632db8e7b73b3bedb499f6c6a4f0fe
   models/components/downloadqueueitem.go:
     id: 8409844efccf
-    last_write_checksum: sha1:36c5c61d11a544f03b5489365297559414ffb09c
-    pristine_git_object: 9664512e43ec89e09027648ffb3b33c559a1f910
+    last_write_checksum: sha1:cf8822766a62ef5497ebeb8a2c653e6e1228f821
+    pristine_git_object: e3a4631ce35170e7b1352dd24939914ad1172816
   models/components/dvr.go:
     id: c11eee1a9b0e
     last_write_checksum: sha1:75be60f6cfd7dbc10c45314d781b5da0795f685f
@@ -7002,8 +7058,8 @@ trackedFiles:
     pristine_git_object: bcb3e415adbf207ef7331d22db6ecdf020c0f963
   models/components/epgcountry.go:
     id: a47f935c0637
-    last_write_checksum: sha1:2913afbd66f9810705daf8ff4d93f58f3a0c83be
-    pristine_git_object: 075c19522f6782c000da030fc5daabe1d33be49b
+    last_write_checksum: sha1:7269967555527869332a107b6b7ae53170b6b2d1
+    pristine_git_object: 5ee73933b337cfca23e2c5e12048e7fb5dd37080
   models/components/epglanguage.go:
     id: 657b351b4fe8
     last_write_checksum: sha1:c3cbdd360c945dee173f12b643f38975aff47998
@@ -7038,16 +7094,16 @@ trackedFiles:
     pristine_git_object: 464100211ae1ccf302e2aac229e782e302f926f7
   models/components/image.go:
     id: 0aa67cd70bd9
-    last_write_checksum: sha1:56283755950fd103a268e4d2427892700a6b3474
-    pristine_git_object: 4de69f392a064c2abddf774ce20b335b9840820f
+    last_write_checksum: sha1:5d1525c3690c74668dfa542251f89f038c0359f5
+    pristine_git_object: 1db9652275eb9fe18b9781db387f8db0f592961d
   models/components/ipresponse.go:
     id: a63d77f038f6
     last_write_checksum: sha1:bd6955f4998fd84610035cc387c40e7aa3dbded1
     pristine_git_object: 9ad6bc5ed45dc7119dd542cde79ebe40729973cd
   models/components/items.go:
     id: 0bcaa91a6499
-    last_write_checksum: sha1:9615188c15dbdec0e93dc90250dcf9fed72c49f8
-    pristine_git_object: d9d0cf7b1786645f912c2fd3e18fec5fab48c6db
+    last_write_checksum: sha1:babcc7aa28b05d32efe517762d8ce8dfc26ac13b
+    pristine_git_object: bae79b6330895d4efea09efdddf72f15663f457f
   models/components/jwkregistrationrequest.go:
     id: 514cad1c2370
     last_write_checksum: sha1:f9697829e4a2c06de48eac461cdfb15db06204c3
@@ -7062,40 +7118,40 @@ trackedFiles:
     pristine_git_object: ec41618be418daad0b40b99c83c627e0e3766d5b
   models/components/librarysection.go:
     id: a2413b0c9db8
-    last_write_checksum: sha1:1242920a4e2364dd3ec2b241252138556bdc51e1
-    pristine_git_object: 47ea0863d07693732fa8e020561643cedf490db7
+    last_write_checksum: sha1:7071bb232dcde33a9da026e3b28676837aa66e24
+    pristine_git_object: 361e222161dc58bfb52b2c085bbfe61dc99eac68
   models/components/librarysections.go:
     id: 899ddc41f505
     last_write_checksum: sha1:2985d0615a32f8b09e1c7ad82385231d3012e756
     pristine_git_object: 2f7614b994334fc71b7e048a245e8941f0cad249
   models/components/lineup.go:
     id: 1f693e6863d0
-    last_write_checksum: sha1:115cbd24f5889ad029ea2ed3a9622b8346f963b8
-    pristine_git_object: 5185e7d90e3864a81a2ad0391bca64725aa57914
+    last_write_checksum: sha1:d597e930dc28d8b1d3a71afc8165304750fb015c
+    pristine_git_object: e90de90d5068998e72b6f78189e63b490c626f24
   models/components/location.go:
     id: fb1982d61043
-    last_write_checksum: sha1:3e4a4469e73f8bf211a222869979e53f67808c46
-    pristine_git_object: 55894531e763aa22ee9ff99b9eb1a5d15133039b
+    last_write_checksum: sha1:d4714ab4f028ab0f574d267f8a489c691d4cdd62
+    pristine_git_object: a230da0fd954a0258ace1c0db30bb486b8e2522d
   models/components/managedhub.go:
     id: 03ed6e812aef
-    last_write_checksum: sha1:0a868ada66c52471e4b5510f62dd86da8d3d816f
-    pristine_git_object: 45a3d0b63d2683a756703b17ca8fe7bce682d9db
+    last_write_checksum: sha1:588561d9db57d7703aaecc71da0e6eec196a5770
+    pristine_git_object: 6c60c7dd20b06c773d61eb5a006aa6f3fbccbb35
   models/components/media.go:
     id: 7038dbe26575
-    last_write_checksum: sha1:13a00d3baa79073b6fbe2df2f33b3659de1f7a76
-    pristine_git_object: f374e0daa27acb3884a5f76b0792bfa990e240d4
+    last_write_checksum: sha1:67a328a2d6ae4752551ecdd0dddb7e6fd3e7faa9
+    pristine_git_object: 3c6de181afc790d979bd8a48ab8f45b57c9beb0a
   models/components/mediacontainer.go:
     id: 522d726ab5ef
     last_write_checksum: sha1:4687f94c6d328d83938a42fe6be1885e1a5f41bb
     pristine_git_object: 8fa249df926e8c2b21a73211e935acc583a471e5
   models/components/mediacontainerwithartwork.go:
     id: bc5a4785761f
-    last_write_checksum: sha1:d4865fcacede9b66b32922aae5a11b6b6a908ca6
-    pristine_git_object: e36d542b39693cfa5f7e8ed9d69a363006a68aed
+    last_write_checksum: sha1:40aad36c8716cc040479353e9e242d9ad0120caf
+    pristine_git_object: fb7308b4ff324bbc5d64ba6a558cbec972de97dc
   models/components/mediacontainerwithdecision.go:
     id: 5866c8fe727f
-    last_write_checksum: sha1:af90eefd2fbdbd36026b1ad907941b5a48ddb486
-    pristine_git_object: b7f38b43ec83270e820f3f707fbc09e61d3ede61
+    last_write_checksum: sha1:d376c049b5a38df4730993f06329678fa132d2dd
+    pristine_git_object: 64acef523af2a86cd7cc6b6f34de4660b63aba07
   models/components/mediacontainerwithdevice.go:
     id: 707d3a38f518
     last_write_checksum: sha1:1e19742ce9c7cd3c8b140f5c0998060277c51879
@@ -7126,12 +7182,12 @@ trackedFiles:
     pristine_git_object: bd2e380ffc9ed3b84929f19292f84d26e0b4276e
   models/components/mediacontainerwithnestedmetadata.go:
     id: ec0a94479d97
-    last_write_checksum: sha1:d8704be0cfa553a7e46932cc79cd6acb3ec93ebc
-    pristine_git_object: b6e5970b96b91a05ce98b1f1ce55def713f9fcee
+    last_write_checksum: sha1:207366cd2b7f751baf69ef0a7893cddd8f9d8129
+    pristine_git_object: 7bf7d2b0d44b2e06dcd6e41ec175423b4d727fac
   models/components/mediacontainerwithplaylistmetadata.go:
     id: 0d7491db326b
-    last_write_checksum: sha1:d1f75b36eb2e5705dc7a58e4115c035acc5baa37
-    pristine_git_object: be1181e04d044d20857d8fe0f2cbe97ae2ad998a
+    last_write_checksum: sha1:4c193487b07cf635c09e5b7435ae8d5882a49c9c
+    pristine_git_object: c91229742b418b787feba5a1bc0142fa8ed86fd7
   models/components/mediacontainerwithplayqueue.go:
     id: 6807cb159ee2
     last_write_checksum: sha1:6dc87a7b4443a13a2efbe28455d55e137c69e59c
@@ -7162,28 +7218,28 @@ trackedFiles:
     pristine_git_object: 5dcde29c93d5962c862e1952159995f401aa5ed7
   models/components/mediagraboperation.go:
     id: 0e7a1996dec8
-    last_write_checksum: sha1:a746826482a0624d832b41f0b50a6265f96ce761
-    pristine_git_object: ac7f94ad7a6c6bc8709a9ff4dbad2fcb34c40ccc
+    last_write_checksum: sha1:98b10baa57e7cb3670eeaf641d5415fcb982437d
+    pristine_git_object: fcde10590eb2b9347bce53f6a0c36e6b71c12d88
   models/components/mediaquery.go:
     id: ebfc4a368b67
     last_write_checksum: sha1:aa54e10d4a0a21b6af5b1f2ce5c63627be50ab6c
     pristine_git_object: 836b7b834173c1b59d7f8e751fa3e40c75d21fc8
   models/components/mediasubscription.go:
     id: 1d18be48aa79
-    last_write_checksum: sha1:2c73f58e23cb059afbd823f01bbfd6a17bcd44dc
-    pristine_git_object: 2054ab08c35a536121a3b72ac054d91a4f36caef
+    last_write_checksum: sha1:841f174afdfd3fbcd096f78ad59b34ce7327f995
+    pristine_git_object: 2bd605f364909dc4e1ed7851d9728afba72b99cc
   models/components/mediatype.go:
     id: 9e964541c619
-    last_write_checksum: sha1:609603a4b4070f1f9914bdb392748b90cd1ca69d
-    pristine_git_object: 8300d5a356a497bfc901f44e70faee3b89fd5152
+    last_write_checksum: sha1:395999224be193aef0b9ece9c34d539c2edb22ea
+    pristine_git_object: 8fc36cf2e06a624214584e8028a512c2530cd30e
   models/components/mediatypestring.go:
     id: a34006efb3ee
-    last_write_checksum: sha1:038a0e9888d8b09269c1a30068405dec56a0c17b
-    pristine_git_object: f1f7b7b204dede2c831301d7ccb740c969826560
+    last_write_checksum: sha1:46bb452407ff1c77a8bde1e014907dfcc9a19aa7
+    pristine_git_object: 1c827e3259769424c262ba74013882ae859dd350
   models/components/metadata.go:
     id: 4cf51d051463
-    last_write_checksum: sha1:d71a924c3cfa9f92b084f35ced47a7815c042bc0
-    pristine_git_object: 28954bf21e99def6f8152013cabc5b0ea443817d
+    last_write_checksum: sha1:215f3bbe03ef1fc535f9e6549229c735e324677a
+    pristine_git_object: 3f20aa184a0fc6aa7f53e86fd3bd8816c9a20855
   models/components/notificationcontainer.go:
     id: 9175050ef905
     last_write_checksum: sha1:a713a7fada04cc94a81fa639277f6708b2820041
@@ -7206,28 +7262,28 @@ trackedFiles:
     pristine_git_object: 8168a8d87e01806a880132c4c817abaf5d010bd0
   models/components/playsessionstatenotification.go:
     id: ae149e7745bb
-    last_write_checksum: sha1:0c96bbf073670f6dbeae745c1d5605974e226dd7
-    pristine_git_object: d0095864752f79a0798de5805a44101ac902be5c
+    last_write_checksum: sha1:529378d63dc7ff2702a1c24a7a88f077ac7f7c29
+    pristine_git_object: 77e53d3d91602c609ea1c1a362139a5e8bda0029
   models/components/plexdevice.go:
     id: 56568eeafe91
-    last_write_checksum: sha1:7346183f22faccb34f3a20d92c91f54a9c11e6f8
-    pristine_git_object: 027bf7c651d979be9d8d65232046250fc4adc2cc
+    last_write_checksum: sha1:7374e5a7c76d3ec9b3c93ab0c7e77eb817542e7a
+    pristine_git_object: 8d470e012f4b1797643fe3a69f0531d274a5af0a
   models/components/plexdownloadsresponse.go:
     id: 1e4606cc69e4
     last_write_checksum: sha1:57e0ad0c1e3459a818598e7a555894c6d4cd82a4
     pristine_git_object: fb852bf03e0285fa95b2f81335a62af317df79bb
   models/components/postresponses200.go:
     id: 756f0a458860
-    last_write_checksum: sha1:31afb4297d2bdd68ebceadcd3859fc40b6605cfa
-    pristine_git_object: 76e271d8fb688cc56765a41ed4446431bc0a7821
+    last_write_checksum: sha1:15b4cc2a2e74abc9f15b1a7f70f78cf88c60ee99
+    pristine_git_object: a0114236c4ba7f93b8cb73ef5fef58033708e3b4
   models/components/progressresponse.go:
     id: a5b3e7be45c6
     last_write_checksum: sha1:8d320c289ab0785634bfcb99165464a4c997c399
     pristine_git_object: 6621856eac853d254bd0a50c6c2ff7f6d8fe49f8
   models/components/protocol.go:
     id: 7e90161a79df
-    last_write_checksum: sha1:ecbbc244a9f41560dad1f92194ece94c844fc277
-    pristine_git_object: dc7c8f8ffee4fffc274b679d1a502dbcd0c984f1
+    last_write_checksum: sha1:955979c36ea4929cb9d2f638f2486daf98e710c8
+    pristine_git_object: 08d7ccb9eda0de36de4372a63ea5147c8e6dbd33
   models/components/provider.go:
     id: a9bc42689454
     last_write_checksum: sha1:bdff8230143873a0e6d86547e7b72525bb1ef86d
@@ -7238,8 +7294,8 @@ trackedFiles:
     pristine_git_object: 982c907f8b70d1abe51f8bdcf12da1ac0a1cc45c
   models/components/release.go:
     id: c695922c9bdf
-    last_write_checksum: sha1:5ba247625b2b4da4ba1e44b0eea508f97c006b7b
-    pristine_git_object: 5fc2abd5393f15827750fb638b23eb4660de7504
+    last_write_checksum: sha1:d65c83707ecb0f3d62d2d330eb26a218aea76881
+    pristine_git_object: b70a7edc05748b990ae0f494fb9caf118cd0d1dd
   models/components/security.go:
     id: 3a5eba5fe9e0
     last_write_checksum: sha1:54a4b9c400155136d082fe68a8d4b1d7204c3a4c
@@ -7258,32 +7314,32 @@ trackedFiles:
     pristine_git_object: 849a075b44bc65fa99d783f42f441e791783508b
   models/components/session.go:
     id: 37f2618e84a3
-    last_write_checksum: sha1:ad24ba6ab34eab6a9031b1a9e8c25e35e1f209d0
-    pristine_git_object: a5e6f6d33e0a2510e264fd56b9dcbed15a652fdd
+    last_write_checksum: sha1:78761ba48a247d9e5847f33837ad1dbcb0f72d18
+    pristine_git_object: 8242ada74c123446d025e6be66991f21343c7b9e
   models/components/setting.go:
     id: 8c6e7f477408
-    last_write_checksum: sha1:17912e446272d58afecaa825afe198b3ee0c467f
-    pristine_git_object: 83f58ad298cdc6a791159f44db1c0134dad88f2f
+    last_write_checksum: sha1:8e531bf8de33c2b9225b5d2e97825bbd04c98111
+    pristine_git_object: c19ac7ef7be8a7431d5554e82d925dc06f749277
   models/components/slashgetresponses200.go:
     id: 5310da2089a3
-    last_write_checksum: sha1:5a5674787d66d9724a5f5ae8caed02be9cd7070c
-    pristine_git_object: dfacddc01b9cfdb2c4278c98fc7b8cf6c6bd41e9
+    last_write_checksum: sha1:04e355e2129f98618aced46ccd42f9d70354bb54
+    pristine_git_object: a0ccc374d244e7ce1c21567379a60bb02bd809ea
   models/components/sort.go:
     id: feb300c1307f
-    last_write_checksum: sha1:a2ec5094ac25d93cba265008eef1120ab6abbd87
-    pristine_git_object: ec4323f8afc7fb5d4a369f8665b560c59af96678
+    last_write_checksum: sha1:24c9c42c7076d90e1fae772fd1a9516a61a565e0
+    pristine_git_object: b0194a00766f3cd4754ef48a0507c463a904bef1
   models/components/statusnotification.go:
     id: 5b958d7386e6
     last_write_checksum: sha1:1975296f040ff226a7c0de054b0f63ee15f356db
     pristine_git_object: 52160f4c8e1ee76b470da371ae697875439e468b
   models/components/stream.go:
     id: 6beac0a7639d
-    last_write_checksum: sha1:78f9081e2c810b83fe800c939e009cd3d5b5ca59
-    pristine_git_object: 27934609998394f7376056890d0fefb71e80483c
+    last_write_checksum: sha1:dfd4abe7814afc0e5667536ea221482c9369322b
+    pristine_git_object: 2cff4e73ba40d7fcbe4c04d581d7b1bd2f17b8fd
   models/components/subtitles.go:
     id: 0c326c274e8f
-    last_write_checksum: sha1:a0ef75c54912e0e0895da9d4ef9dfd9c4b4deae1
-    pristine_git_object: ac9c8b449e88864331d8c944e1fcf33ccd2c89ab
+    last_write_checksum: sha1:afd9456e6545d71d7b023a7a515853b0196d322f
+    pristine_git_object: 04b617d58dd88730ac1422867187e371b7e647a8
   models/components/successresponse.go:
     id: 43b43fb7692b
     last_write_checksum: sha1:a220c27f15903b5626b5cc1a3660d835f355584c
@@ -7306,16 +7362,16 @@ trackedFiles:
     pristine_git_object: 677c11ed7dc6c6b3d44a48bf6f68393c9e2624e1
   models/components/transcodejob.go:
     id: 81cff60f9069
-    last_write_checksum: sha1:8aebc7f40684d9ce93bdfcf6be99bcda8de46664
-    pristine_git_object: 553dd7a708d539fc2cc53856ca4b0be3df8bbf8f
+    last_write_checksum: sha1:cf206aa4b38022157a51b91405dc1b8c86dc922c
+    pristine_git_object: e37a07c53fbf603f73e24f284294dbdd1da10fab
   models/components/transcodesession.go:
     id: dc8017b60b85
     last_write_checksum: sha1:29d94503d986566e910bd0042ae3219c774d1c58
     pristine_git_object: cf95216ea14d109bac3fcc1d0f5a1e8ea2bf7f6c
   models/components/transcodetype.go:
     id: 09910c15ad61
-    last_write_checksum: sha1:5067408e3404b94d36d6966e7a62e62cfbcdbbc5
-    pristine_git_object: 3a4a54e5f02fcea1abd8490f05c53cff8efe3095
+    last_write_checksum: sha1:e6d6a44f43b2bc2e7e9102bccbde05d69fe80824
+    pristine_git_object: 0a3431c4fb8dfc7e6aa36638c5e29138bdceb5f6
   models/components/ultrablurcolors.go:
     id: 86d922d1e283
     last_write_checksum: sha1:0a8d7ca5404f6012ffd617fefaec1115c3bd45a3
@@ -7330,16 +7386,16 @@ trackedFiles:
     pristine_git_object: 4b213a78381ee3706b86915c6a215273dd7c0302
   models/components/userplexaccount.go:
     id: 86241d655af5
-    last_write_checksum: sha1:cce4e103c8133528ef84cee042fd5c10888a19c6
-    pristine_git_object: c3d3b0894de3c1b780add28c0a7c05b79c68e538
+    last_write_checksum: sha1:94ba152df91775e87d0af7bbac2584ddf3cf58ea
+    pristine_git_object: 863ff79f75908b5f946a5b15875dea85b53a487d
   models/components/userprofile.go:
     id: 4b076351db21
-    last_write_checksum: sha1:bf7f811c62127e60808be20d459943bbd1fa12e3
-    pristine_git_object: 3f2d93e18d262ba0d2427abc250a75e114935a08
+    last_write_checksum: sha1:9fc577067cd40e163364b13e589a3be6bcd8f5ce
+    pristine_git_object: 2935249ea91a7e3b3ebd75edac0d3278ac48eb1c
   models/components/webhookpayload.go:
     id: 80882d948371
-    last_write_checksum: sha1:bd875190ce2914297e24fe9ff6b7e2c4ac658b4b
-    pristine_git_object: ba6648d706af28d58b6b9612be6e126a3314461e
+    last_write_checksum: sha1:9225f2d4d54f4dc7205f8fc2ca5a1786840a7c0e
+    pristine_git_object: 89831f23cd1e5b352f06bffd2219fef73b9c4a1e
   models/operations/acceptinvite.go:
     id: f21f1a018324
     last_write_checksum: sha1:7e1f734db382176763d836a1f72ce8ec68ef64df
@@ -7494,8 +7550,8 @@ trackedFiles:
     pristine_git_object: ce9b4acec8898475c7e374cbf40afeffd3dca2a6
   models/operations/createmarker.go:
     id: 0522de0ef39e
-    last_write_checksum: sha1:49211ae5cb2ac80b0165ae7de2cdbb8722f2f223
-    pristine_git_object: 41261e713286548b61b934ace95570ab21d0a321
+    last_write_checksum: sha1:ab3062bd94dc05acc8f4db95c382debbb959b20d
+    pristine_git_object: c04bb82cb36099c9e0a4a98fd56ef7f9036097b2
   models/operations/createoauthpin.go:
     id: 5919085e319d
     last_write_checksum: sha1:65609dbac212168f55614fee6d102e1c2cbe67c8
@@ -7506,16 +7562,16 @@ trackedFiles:
     pristine_git_object: 2b12625b8cf315777b97b49c6ed4cfd16eae1048
   models/operations/createplayqueue.go:
     id: 1809669d8e56
-    last_write_checksum: sha1:1237bc0e2939d7d8cb3d920da4732d54bfb6f261
-    pristine_git_object: d2c8ecc77fd95f7ce0e1c8565cb97454b2563162
+    last_write_checksum: sha1:b7e9bdbc4473d85c7b2aac5f3395d0d74f4ade12
+    pristine_git_object: 738500f18ed7678a1158e6e9c68efc7b47ebdd7f
   models/operations/createsubscription.go:
     id: 16b511206b4f
     last_write_checksum: sha1:a45829366ce5e90190771a872264b3f62f89d2d8
     pristine_git_object: ddbde16d9a9e6f098d8727e14e7790c58ac5cd91
   models/operations/createtransienttoken.go:
     id: 5c87814b2852
-    last_write_checksum: sha1:668c31a131baf7fa81295a308b2fdf21ea9d2010
-    pristine_git_object: 19c4eb8f0fea0e623273779bd68c4987ec4063bb
+    last_write_checksum: sha1:7bb0868d433cd376a233281f1ec9fad43861ace1
+    pristine_git_object: 5814ca2ee5ef7e428e092bf4e15cff0e91de9bdf
   models/operations/deletecaches.go:
     id: ef7c9b860a03
     last_write_checksum: sha1:4737670059eb1c33304313defca4faca0ca1f3ac
@@ -7618,8 +7674,8 @@ trackedFiles:
     pristine_git_object: b265ff82c3d9a69f3849aef287db37504d24bafc
   models/operations/discoverdevices.go:
     id: 0b1dc4c7c921
-    last_write_checksum: sha1:6fcd6e95062bf25477744c64990d77bec5597695
-    pristine_git_object: 256686d82bfb2180e2afc5fe48d8199ff77545a4
+    last_write_checksum: sha1:b373027bae0ea858acc840b96be51861f66cd03c
+    pristine_git_object: 71abea1155585044e1733fc7baf9acb0c3c29603
   models/operations/downloaddatabasediagnostics.go:
     id: 861a66997725
     last_write_checksum: sha1:a2d02b018990b7ba56b0e8a6d993dc5488c6daf4
@@ -7950,16 +8006,16 @@ trackedFiles:
     pristine_git_object: 5a1efb38df91f62edbc6444cf2b7d00b3a340ab4
   models/operations/getimagefrombif.go:
     id: 1d6aa6b94abe
-    last_write_checksum: sha1:927f8b560f54f385b01f9e7895b2caf2cc1e66d3
-    pristine_git_object: c9809a1cf11f1109b8df60774ecd1412c76c8f90
+    last_write_checksum: sha1:f4766027d8e8bfda52234d7812c3188c01a1425b
+    pristine_git_object: 9ffc6c874f7545605635eda06ae5c20dd501902c
   models/operations/getip.go:
     id: 2ce9514f9b67
     last_write_checksum: sha1:715c1fbf8c0f9ee7f5fdca62f35c085ddb5ff05b
     pristine_git_object: 8e847e2a062d84798cc83c1fc51cf13e166a9e4a
   models/operations/getitemartwork.go:
     id: 93751866927a
-    last_write_checksum: sha1:327cc9b9b9a3896817404f87fa97eff52cba33c3
-    pristine_git_object: fbcfde0e0e8b8ca5749ce2df6c9839060ee5e1c1
+    last_write_checksum: sha1:576e97e19069a06c39090161480675ddb4090f13
+    pristine_git_object: d5f256118223adbb0951b8c5391d0057f805991a
   models/operations/getitemdecision.go:
     id: 35118605ba85
     last_write_checksum: sha1:6310bfa4e9fc86d1162692961ce6edc5343240d1
@@ -7978,8 +8034,8 @@ trackedFiles:
     pristine_git_object: 299129f1bcafacc0f127a6432d4527572c9d090f
   models/operations/getlibrarydetails.go:
     id: 308a1a2656e7
-    last_write_checksum: sha1:f9db19e52514201ee8551993d9952a2cf858f811
-    pristine_git_object: 6874526994b960e0e6cb00178db7ea7ed401d573
+    last_write_checksum: sha1:87f7346f6e41495c838e42cb38bea53421569de4
+    pristine_git_object: 8e2a2dec8edc6a00488de81391115e5dbc228511
   models/operations/getlibraryitems.go:
     id: 23c0cf8800a0
     last_write_checksum: sha1:e2cf14bd1cf1115d4915eb7cf6ee00f2305d7404
@@ -8002,8 +8058,8 @@ trackedFiles:
     pristine_git_object: 83a3883b171f6496a670e54de1f11abc4b7d088a
   models/operations/getlineupchannels.go:
     id: f13e8966a0f8
-    last_write_checksum: sha1:ad9eaa5a09347e444f6d1ce7ff417af592d6a75c
-    pristine_git_object: 68a70ab42e009736ce2f7ae30e4871087d31aaba
+    last_write_checksum: sha1:79623bb63e09aa9fa687f5bc6cabefce3d922743
+    pristine_git_object: bbc651c8dc65837c8f9464af7d8bcf13a5f3a1dc
   models/operations/getlivetvsession.go:
     id: 0c7ffd3d9722
     last_write_checksum: sha1:9ecbbe6071f028a91711e4076b0f16f65b22d747
@@ -8082,8 +8138,8 @@ trackedFiles:
     pristine_git_object: be7209f84383e6c33285f65494511125b2a3cd81
   models/operations/getpartindex.go:
     id: eb5c24a23799
-    last_write_checksum: sha1:9e63920d1b08cd8f1ccd892b19babbca4733f8c0
-    pristine_git_object: 82956113bb5f64c3db2e31d6af5352859a95d5ba
+    last_write_checksum: sha1:7918f9832fe4298839394ef455dafd880e3790c3
+    pristine_git_object: 20369d15f8b93bd00d26c35dc955e8bda9cbc182
   models/operations/getperson.go:
     id: 20f8163486e6
     last_write_checksum: sha1:c2ab604a62d03a0130404443ec533c186a961b18
@@ -8094,16 +8150,16 @@ trackedFiles:
     pristine_git_object: 0115addf4e4ab5ce6d2d03c1c64f90016cb35236
   models/operations/getplaylistgenerator.go:
     id: 105393191ec2
-    last_write_checksum: sha1:3495c42c33166182a22ad64cc93b5a0fca33bf6e
-    pristine_git_object: 9feaaa7ac6689df9a6430dde87646386e837a570
+    last_write_checksum: sha1:87d4f6224c6ff90072003238e1ccd426b1844cca
+    pristine_git_object: c94d1f46dba90af740d85b5c0b34b4d6fdea3a1d
   models/operations/getplaylistgeneratoritems.go:
     id: 3bf15140565a
-    last_write_checksum: sha1:a6e069544a72ed02a2dcfde911411c052b808fb6
-    pristine_git_object: 676d7f81f8a8356aa2237901bed70f6e0881a7d7
+    last_write_checksum: sha1:d23700331ab0a48aa3cacf20279ea98615a513b1
+    pristine_git_object: 69b4b1ce6de719b6cfb6581a3b233ec8ed4d3fa7
   models/operations/getplaylistgenerators.go:
     id: 035927da5b24
-    last_write_checksum: sha1:14bce2ed51b964a9935061bde0b12ccf9bb5c4a4
-    pristine_git_object: bc5005ac836071e7610d018e85b2331f2f5e14a9
+    last_write_checksum: sha1:9ed84fe8c67903eaa5987356714546b56d083ac9
+    pristine_git_object: 4d26549db21566db205b40e740471e9b368e7d15
   models/operations/getplaylistitems.go:
     id: 119920e53f77
     last_write_checksum: sha1:27a3ca1f62d41cd877c93e2979a808b1c4afd781
@@ -8258,8 +8314,8 @@ trackedFiles:
     pristine_git_object: 2ccd85f64849aacf16db6d283f455d994a87f993
   models/operations/getserverresources.go:
     id: d53f059542e4
-    last_write_checksum: sha1:22af32292035819e29e1719a51c7ae66f20983c5
-    pristine_git_object: ad6d5c6246c160635ea7345a4041c27fc85eafb1
+    last_write_checksum: sha1:c306a2a1a9e388be8c08a5c95ce30561706e1afa
+    pristine_git_object: 4cbbb608e28de9717f52e9ae3951f3ce2283f916
   models/operations/getserveruserfeatures.go:
     id: 952745c66025
     last_write_checksum: sha1:0ef0e3b7a17e549c91cd13da37ea933dc91c1752
@@ -8378,8 +8434,8 @@ trackedFiles:
     pristine_git_object: 576c529f119cc520acd647d75677effde45c4304
   models/operations/getusers.go:
     id: 7f28a6cdfd6e
-    last_write_checksum: sha1:817bd52f25c4fcf408fa033c229900f1e793014a
-    pristine_git_object: 733a14d34cc310f3b484db1b54ee39280c390b29
+    last_write_checksum: sha1:c5495100b4bf7b8f725970e36d6f3fecaf9c9cdd
+    pristine_git_object: 47c42984797c2d7ecb5d74af169fba4a73835012
   models/operations/getuserserver.go:
     id: f50f81ab550c
     last_write_checksum: sha1:49b7687a96a8d6232d6762fdb883e6229c7b9252
@@ -8454,16 +8510,16 @@ trackedFiles:
     pristine_git_object: c7d2d454525b6de28b7afa24c85eea6c7cb1138b
   models/operations/listplaylists.go:
     id: 17c00800c45d
-    last_write_checksum: sha1:b77e7b50313132008ea49d498fa741f22e40d07a
-    pristine_git_object: 305b0de87dac0ffc79b518ad7d486fd59e6ee0a2
+    last_write_checksum: sha1:f61f19fc13ffa2a0d40c97caa3ca3142b21299dc
+    pristine_git_object: ce2242d0d5a1092b1e23fb90228b49d25b036106
   models/operations/listproviders.go:
     id: b8e74508ff52
-    last_write_checksum: sha1:b6ff0a680b444bbd96a29223a3d0d3f4d7ac0c34
-    pristine_git_object: f4c976da6e8fa13c140f8db53f3b0e896efa8327
+    last_write_checksum: sha1:702b5a782664a8388baaecf41e1ca1e39cda9988
+    pristine_git_object: ae2faa1e0f30dffe882100e54739ff9a04e1f073
   models/operations/listsessions.go:
     id: ddef02fe1441
-    last_write_checksum: sha1:84d62d92d0da72d473e37ad54c591a5c86120650
-    pristine_git_object: 7fc546c0413d05c1ae848a7a69aec464553833af
+    last_write_checksum: sha1:9b19fe02ac61b9c2a7d497e3a92d0129b32ac9cb
+    pristine_git_object: 042c445a724cef05abd4f0ebea3f05a988609fd6
   models/operations/listsimilar.go:
     id: be4b5e8da433
     last_write_checksum: sha1:5b8ffc230665079efccfd416528ef419a33183b1
@@ -8474,8 +8530,8 @@ trackedFiles:
     pristine_git_object: d43f96ea4445851f310d0dc4707edc11c53c8101
   models/operations/makedecision.go:
     id: 50b8f521ba5a
-    last_write_checksum: sha1:ed144043dba449870aa52415b3b74e339b2346fb
-    pristine_git_object: 4d0c67c1efc1f8ad35ddb3ed523191ab521d7f8b
+    last_write_checksum: sha1:d527b4567878b03da5168ec0c86c343a1e6d9672
+    pristine_git_object: 1ad9cdec23c1ea5b20fda3511dd92136e00d33b2
   models/operations/markplayed.go:
     id: 21595d7f77b6
     last_write_checksum: sha1:b43bfb7edb051853b8fc83ee735826f6b6b0e8b1
@@ -8498,8 +8554,8 @@ trackedFiles:
     pristine_git_object: 10978ad56237a42ee3883b3fe291ec789e767c2f
   models/operations/modifyplaylistgenerator.go:
     id: 9053dadad9d1
-    last_write_checksum: sha1:f9d286cb3e132a04af5a97dc99acdaa82cce3819
-    pristine_git_object: 4ab8cada41be52a45db77e9dbca81959807978c2
+    last_write_checksum: sha1:4100c1ed36f064e9bb4be8ce0c9b74d46afb69f2
+    pristine_git_object: 0e08fa143a3bcccdaa16ee714eafa59e75b1f704
   models/operations/movecollectionitem.go:
     id: f3f850fe04de
     last_write_checksum: sha1:23b1d92a839efd129108133333933f4d9871a777
@@ -8586,16 +8642,16 @@ trackedFiles:
     pristine_git_object: af98e155fe54db6fd0704ee9a84abc37d13e42bd
   models/operations/playersetparameters.go:
     id: a731d47aa7ec
-    last_write_checksum: sha1:2375bd5c6928d7c2a47f99452b02ea6fac472a98
-    pristine_git_object: afeca948a401065f59231c69a7290f808968f445
+    last_write_checksum: sha1:57084f3db04c9a2074c0402c7d41fe37ff39388c
+    pristine_git_object: 2b9117ee114bea4eb7d3535f28b6733b662a6e21
   models/operations/playersetrating.go:
     id: 1565f28b57dc
     last_write_checksum: sha1:ca12eb6d4b72878ac9e448dfb3af94e1d7aa4a4a
     pristine_git_object: 8a7eb2302aeed27d101b27490b0a324742f4a54a
   models/operations/playersetstate.go:
     id: c70639700461
-    last_write_checksum: sha1:19b2ec0693ecdc72b32535cb0dfaeb37c39ecaa1
-    pristine_git_object: 69cd580d6068ce195380816c60263a94ce7afa2a
+    last_write_checksum: sha1:a741ca1515c32648e716123c1c9e3dc80621c397
+    pristine_git_object: 2b736bbc29e41540503475aaf961fb654d9f8a69
   models/operations/playersetstreams.go:
     id: 90e8cfd29721
     last_write_checksum: sha1:9c58848151fb6133e0b8553b2a4118062f17182e
@@ -8646,8 +8702,8 @@ trackedFiles:
     pristine_git_object: ce6d88af2362e0e5cb595c979a6cb18a556dc3a2
   models/operations/postuserssignindata.go:
     id: 22781e1c1001
-    last_write_checksum: sha1:0bb9a9003c3493d2cd9d2471680f1633c3148f59
-    pristine_git_object: b4271ce476e3286eeccbfcc44c3f988ed2bcfa67
+    last_write_checksum: sha1:2d46ffc4fa2ea8adc245f09837e8277e848fbd1b
+    pristine_git_object: 506fd827e20e2062ed4a0e3520fe505b159fcd09
   models/operations/processsubscriptions.go:
     id: 1f4422b7d749
     last_write_checksum: sha1:00cb31316f8812d7b767c3f4bc41b56ce380ead0
@@ -8658,8 +8714,8 @@ trackedFiles:
     pristine_git_object: 000bc0049b9b4288669bbf1307718030a07650b7
   models/operations/refreshplaylist.go:
     id: dc2736ecd281
-    last_write_checksum: sha1:8baf437b71c211a95017e23d47fe8f0673d99e35
-    pristine_git_object: 8fb0e9a28a978396cf3c2c8a9bb739e8068bdf21
+    last_write_checksum: sha1:0e99b97d551cca6cdd2dbfb97671a3e7d603d898
+    pristine_git_object: daf541772a5089ac5ae8464872d861f2322d08a0
   models/operations/refreshproviders.go:
     id: 521c89784e28
     last_write_checksum: sha1:140d5b66a1b86da9f25111581c98165a5a2f793b
@@ -8726,8 +8782,8 @@ trackedFiles:
     pristine_git_object: 6e2d6d19cfbab17306bbc87cde05fcbf237321c2
   models/operations/report.go:
     id: ea84c6fde16e
-    last_write_checksum: sha1:3e6dc81ad9653360bc0d31d5a4eaa20f99474341
-    pristine_git_object: c1bc13ad10028a5fe3aa4c20435fd9ac1a8e5996
+    last_write_checksum: sha1:b2b1aa1819a92d6efc1b2f7ad396532164f0402d
+    pristine_git_object: c5ac22bf42a1008a95c44f69ec9378800685673f
   models/operations/resetplayqueue.go:
     id: d7edb5507412
     last_write_checksum: sha1:b1234488af18beb64d075006644627e39f40ed35
@@ -8774,8 +8830,8 @@ trackedFiles:
     pristine_git_object: 9953fb0966fa94e30dd9a0ecdecf9568236a40df
   models/operations/setitemartwork.go:
     id: fed510e5574f
-    last_write_checksum: sha1:fd21c954e613d1b87c87b2227cf435de1c237ba3
-    pristine_git_object: f3c52d6696f3ec3a6f5cbd2cf191de169f373c00
+    last_write_checksum: sha1:026c3c27f90a40a2d2e95f85711ffa387baee17e
+    pristine_git_object: 9920ce443b8926f4369b4432f059d96af1fe38dc
   models/operations/setitempreferences.go:
     id: b2967bf21a2f
     last_write_checksum: sha1:f6f1c283622b762a629e066bbd7402ef0c5e97e8
@@ -8830,16 +8886,16 @@ trackedFiles:
     pristine_git_object: 22c75b93c6a2912f3d845131477db73cbd026aa9
   models/operations/starttask.go:
     id: 00ec6ba718cc
-    last_write_checksum: sha1:7e6a7753dc781579da3740368875cfb5c06ebfc4
-    pristine_git_object: a6ee74f901b459eca8d32185b473914bb7b20fb6
+    last_write_checksum: sha1:675dee0c773365fc1016fa6a51b6d1d247670e08
+    pristine_git_object: 7a52e6068e9caba5efa51b41450657a78dc20fba
   models/operations/starttasks.go:
     id: 3823b35d69fa
     last_write_checksum: sha1:fc06db19ae6c15afb359cf0f620127f238e576aa
     pristine_git_object: 956b1fc6471017c73db2705613c751d32e5fd8e4
   models/operations/starttranscodesession.go:
     id: 461352440dcd
-    last_write_checksum: sha1:34037dd94ee344bf4f18db6c37b2ef6af7e3526d
-    pristine_git_object: 1506eb3e847216f3bedee40e88108135a2a09ec4
+    last_write_checksum: sha1:bd74b2f1b3c223d41e73d54e8ab042b66df644e1
+    pristine_git_object: 94301b6556f33e8ad16284947ec360c6e0f69490
   models/operations/stopallrefreshes.go:
     id: e358de58c4f8
     last_write_checksum: sha1:8bdfe4aba6a96d0a8bd02f6f3d55398f2862b8f5
@@ -8854,8 +8910,8 @@ trackedFiles:
     pristine_git_object: b0a35ad7905127703233cc08e27d6e9d606e7116
   models/operations/stoptask.go:
     id: 5a8af604df15
-    last_write_checksum: sha1:a2cc0ab53cbef3310eb1f55ffb28836f62faf9fb
-    pristine_git_object: 7bc8b53cc3b42a7e489475c05a9dbb081d7d25bb
+    last_write_checksum: sha1:bd1faa800b2051d141dc3af56e1b9ba80ce58f0a
+    pristine_git_object: e1e535476ac62bd0f7ead6e0b9e7b7856f4ac73c
   models/operations/stoptasks.go:
     id: 487c5a026303
     last_write_checksum: sha1:0296f1ac7058c8a48a2d130bb9d47c9d9f95465d
@@ -8870,16 +8926,16 @@ trackedFiles:
     pristine_git_object: 36f8fff3e10984756eab08439bd669c8273e5b60
   models/operations/transcodeimage.go:
     id: 8d5bd7a17a1a
-    last_write_checksum: sha1:e73058a4069dae713f160ccd12008e76ed52dcdb
-    pristine_git_object: 2c8a73af52bbc42d6e8d4935c90f7921799fef4a
+    last_write_checksum: sha1:2a26c25f2649b2d63887547dca0a6fa2c5314ee6
+    pristine_git_object: 953f210879134870ba8a12e3dec5a99d0595fa19
   models/operations/transcodemusic.go:
     id: 76ca7b304a1d
     last_write_checksum: sha1:3c7bd371b254874eb874327a40f5a05f28d8c600
     pristine_git_object: e507ee7b13b36742e86d24a313eeb8a6ce637038
   models/operations/transcodesubtitles.go:
     id: 93fa13c9bee9
-    last_write_checksum: sha1:255c84a3fecfbfb790536651d5e25e8bfa076566
-    pristine_git_object: b365396e3e40ddc8d7a32748f5cc0761318cd2f9
+    last_write_checksum: sha1:fef1991378d76b2dc4ed88360d18f8c4eccc9924
+    pristine_git_object: 81c0959d764231810c0fef55a1cf96b63e5cb20d
   models/operations/triggerfallback.go:
     id: 764ecdf9ab38
     last_write_checksum: sha1:425e96d54c14a2b9a5ec9d23a30c95aaa137d03e
@@ -8922,8 +8978,8 @@ trackedFiles:
     pristine_git_object: 59cf8e02c9aa9ae8277a488661fa2768d4d406a9
   models/operations/updateitemartwork.go:
     id: d635652d8ddb
-    last_write_checksum: sha1:a86a357e627b212b81e5be50e0fc2b18b7443769
-    pristine_git_object: 53febf8492d1ae0d8cd45165a8391c1937c87de1
+    last_write_checksum: sha1:0933cb56d47cb4056fa82eb4428fedde3c8ce9b6
+    pristine_git_object: 048b7701e67e99fe7a6654ff0740797f9f5e5ad8
   models/operations/updateitems.go:
     id: 781114d85b7b
     last_write_checksum: sha1:df80018f0cb1714ca84a36aaf69c204d45aa5c6b
@@ -8966,8 +9022,8 @@ trackedFiles:
     pristine_git_object: 0d2f1334e08ad877b583abea46437e2ef0b0ae07
   models/operations/writemessage.go:
     id: ac5cb268c119
-    last_write_checksum: sha1:a7e68338fe022b1b96da4fd2d6acba1814fab02a
-    pristine_git_object: fdbedf54f3656a52d8a202d083922b68008aa3cc
+    last_write_checksum: sha1:77df2f50b5f311b8eb0b7ef7e55b5e5dfbcc6071
+    pristine_git_object: 17fa33b1f55bb490d6b6944adf1f8f5d12eb0a47
   models/sdkerrors/badrequest.go:
     id: b2383422cac9
     last_write_checksum: sha1:89cf06722a8e9c6e55c22c2f87ee5737d08bb81e
@@ -9018,8 +9074,8 @@ trackedFiles:
     pristine_git_object: 08b82d22188dd9ca07303bfbce2e10e612ed5cdf
   plexapi.go:
     id: 08c9dfa9b434
-    last_write_checksum: sha1:43c4cb453bce89b1dee7b1ef2e2cb99f5bf5342a
-    pristine_git_object: c2494953ec54cbb011aa1d9f9999e4a782084db5
+    last_write_checksum: sha1:df8723a3879a884f8f926c83de8900cf156b49cd
+    pristine_git_object: 2031dc57c58571656f512fda85e828ce921a2736
   preferences.go:
     id: fcfda30d344e
     last_write_checksum: sha1:f2829691331776f30e4847cfe4b71a62711cd807
@@ -18593,7 +18649,113 @@ examples:
           application/json: {"errors": [{"code": 1, "message": "string value", "status": 1}]}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Go SDK Changes:\n* `PlexApi.Playback.GetProgress()`:  `response.MediaContainer.Video[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Provider.SearchDiscover()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Provider.GetWatchlist()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Users.GetHome()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.DownloadQueue.GetItemDecision()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetAllHubs()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetContinueWatching()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetContinueWatchingItems()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetHomeRecentlyAdded()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetPromotedHubs()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetMetadataHubs()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetPostplayHubs()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetRelatedHubs()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetSectionHubs()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Search.SearchHubs()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Search.VoiceSearchHubs()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetLibraryItems()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.IngestTransientItem()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetLibraryMatches()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetRecentlyAddedGlobal()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetLibrarySectionsFallback()`:  `response.MediaContainer.Directory[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSections()`:  `response.MediaContainer.Directory[].Location[].Path` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.AddSection()`:  `response.MediaContainer.Directory[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataChildren()`: \n  *  `request.Request` **Changed**\n  *  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.ComputeSonicPath()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataGrandchildren()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataGrandparent()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetNearestMetadata()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataOnDeck()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataParent()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataReviews()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetAllItemLeaves()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetExtras()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.ListMatches()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetRelatedItems()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.ListSimilar()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetItemTree()`:  `response.MediaContainer.MetadataItem[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.ListPersonMedia()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetLibraryDetails()`:  `response.MediaContainer.Directory[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionArtists()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.Autocomplete()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetByContentRating()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetByDecade()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetByFolder()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetByResolution()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetByYear()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionClips()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetCollections()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetCommon()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionEpisodes()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetLibrarySectionHubs()`:  `response.MediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionMovies()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetNewestForSection()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetOnDeckForSection()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionPhotos()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionPlaylists()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetRecentlyAddedForSection()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.SearchSection()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionShows()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetUnwatchedForSection()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.DvRs.GetDvrChannels()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.DvRs.GetDvrGuide()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.DvRs.TuneChannel()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Epg.GetEpgGuide()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Epg.SearchEpg()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LiveTv.GetDvrRecordings()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LiveTv.GetSessions()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LiveTv.GetDvrRecordingsByDvr()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LiveTv.GetLiveTvSession()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.GetAllSubscriptions()`:  `response.MediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.CreateSubscription()`:  `response.MediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.GetScheduledRecordings()`:  `response.MediaContainer.MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.GetTemplate()`:  `response.MediaContainer.SubscriptionTemplate[].MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.GetSubscription()`:  `response.MediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.EditSubscriptionPreferences()`:  `response.MediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.ReorderSubscription()`:  `response.MediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Transcoder.GetTranscodeSessions()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Transcoder.MakeDecision()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Playlist.ListPlaylists()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Playlist.GetPlaylist()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Playlist.GetPlaylistItems()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.CreatePlaylist()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.ClearPlaylistItems()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.AddPlaylistItems()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.DeletePlaylistItem()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.ModifyPlaylistGenerator()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.GetPlaylistGeneratorItems()`:  `response.MediaContainer.Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.MovePlaylistItem()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.AddToPlayQueue()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.ClearPlayQueue()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.ResetPlayQueue()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.Shuffle()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.Unshuffle()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.DeletePlayQueueItem()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.MovePlayQueueItem()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Status.ListSessions()`:  `response.MediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetCollectionItems()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetMetadataItem()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetAlbums()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.ListContent()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetAllLeaves()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetSonicPath()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetSonicallySimilar()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryCollections.AddCollectionItems()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryCollections.UpdateCollectionItem()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryCollections.MoveCollectionItem()`:  `response.MediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionFolder()`: **Added**\n"
+releaseNotes: |
+  ## Go SDK Changes:
+  * `PlexApi.Playback.GetProgress()`:  `response.MediaContainer.Video[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Provider.SearchDiscover()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Provider.GetWatchlist()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Users.GetHome()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.DownloadQueue.GetItemDecision()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetAllHubs()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetContinueWatching()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetContinueWatchingItems()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetHomeRecentlyAdded()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetPromotedHubs()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetMetadataHubs()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetPostplayHubs()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetRelatedHubs()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetSectionHubs()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Search.SearchHubs()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Search.VoiceSearchHubs()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetLibraryItems()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.IngestTransientItem()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetLibraryMatches()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetRecentlyAddedGlobal()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.AddSection()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataChildren()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.ComputeSonicPath()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataGrandchildren()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataGrandparent()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetNearestMetadata()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataOnDeck()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataParent()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataReviews()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetAllItemLeaves()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetExtras()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.ListMatches()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetRelatedItems()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.ListSimilar()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetItemTree()`:  `response.MediaContainer.MetadataItem[]` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.ListPersonMedia()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetLibraryDetails()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionArtists()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.Autocomplete()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetByContentRating()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetByDecade()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetByFolder()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetByResolution()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetByYear()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionClips()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetCollections()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetCommon()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionEpisodes()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionFolder()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetLibrarySectionHubs()`:  `response.MediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionMovies()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetNewestForSection()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetOnDeckForSection()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionPhotos()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionPlaylists()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetRecentlyAddedForSection()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.SearchSection()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionShows()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetUnwatchedForSection()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.DvRs.GetDvrChannels()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.DvRs.GetDvrGuide()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.DvRs.TuneChannel()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Epg.GetEpgGuide()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Epg.SearchEpg()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LiveTv.GetDvrRecordings()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LiveTv.GetSessions()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LiveTv.GetDvrRecordingsByDvr()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LiveTv.GetLiveTvSession()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.GetAllSubscriptions()`:  `response.MediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.CreateSubscription()`:  `response.MediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.GetScheduledRecordings()`:  `response.MediaContainer.MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.GetTemplate()`:  `response.MediaContainer.SubscriptionTemplate[].MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.GetSubscription()`:  `response.MediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.EditSubscriptionPreferences()`:  `response.MediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.ReorderSubscription()`:  `response.MediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Transcoder.GetTranscodeSessions()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Transcoder.MakeDecision()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Playlist.ListPlaylists()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Playlist.GetPlaylist()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Playlist.GetPlaylistItems()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.CreatePlaylist()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.ClearPlaylistItems()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.AddPlaylistItems()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.DeletePlaylistItem()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.ModifyPlaylistGenerator()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.GetPlaylistGeneratorItems()`:  `response.MediaContainer.Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.MovePlaylistItem()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.AddToPlayQueue()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.ClearPlayQueue()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.ResetPlayQueue()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.Shuffle()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.Unshuffle()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.DeletePlayQueueItem()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.MovePlayQueueItem()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Status.ListSessions()`:  `response.MediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetCollectionItems()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetMetadataItem()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetAlbums()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.ListContent()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetAllLeaves()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetSonicPath()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetSonicallySimilar()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryCollections.AddCollectionItems()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryCollections.UpdateCollectionItem()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryCollections.MoveCollectionItem()`:  `response.MediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
 generatedFiles:
   - .gitattributes
   - /models/components/accepts.go

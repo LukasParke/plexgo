@@ -22,6 +22,18 @@ const (
 func (e ImageType) ToPointer() *ImageType {
 	return &e
 }
+
+// ImageTypeValues returns every known ImageType value in schema order.
+func ImageTypeValues() []ImageType {
+	return []ImageType{
+		ImageTypeBackground,
+		ImageTypeBackgroundSquare,
+		ImageTypeBanner,
+		ImageTypeClearLogo,
+		ImageTypeCoverPoster,
+		ImageTypeSnapshot,
+	}
+}
 func (e *ImageType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

@@ -20,6 +20,14 @@ const (
 func (e PlexDeviceProtocol) ToPointer() *PlexDeviceProtocol {
 	return &e
 }
+
+// PlexDeviceProtocolValues returns every known PlexDeviceProtocol value in schema order.
+func PlexDeviceProtocolValues() []PlexDeviceProtocol {
+	return []PlexDeviceProtocol{
+		PlexDeviceProtocolHTTP,
+		PlexDeviceProtocolHTTPS,
+	}
+}
 func (e *PlexDeviceProtocol) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

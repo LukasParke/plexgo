@@ -277,6 +277,14 @@ const (
 func (e GetPlaylistGeneratorItemsSkipChildren2) ToPointer() *GetPlaylistGeneratorItemsSkipChildren2 {
 	return &e
 }
+
+// GetPlaylistGeneratorItemsSkipChildren2Values returns every known GetPlaylistGeneratorItemsSkipChildren2 value in schema order.
+func GetPlaylistGeneratorItemsSkipChildren2Values() []GetPlaylistGeneratorItemsSkipChildren2 {
+	return []GetPlaylistGeneratorItemsSkipChildren2{
+		GetPlaylistGeneratorItemsSkipChildren2Zero,
+		GetPlaylistGeneratorItemsSkipChildren2One,
+	}
+}
 func (e *GetPlaylistGeneratorItemsSkipChildren2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -374,6 +382,14 @@ const (
 func (e GetPlaylistGeneratorItemsSkipParent2) ToPointer() *GetPlaylistGeneratorItemsSkipParent2 {
 	return &e
 }
+
+// GetPlaylistGeneratorItemsSkipParent2Values returns every known GetPlaylistGeneratorItemsSkipParent2 value in schema order.
+func GetPlaylistGeneratorItemsSkipParent2Values() []GetPlaylistGeneratorItemsSkipParent2 {
+	return []GetPlaylistGeneratorItemsSkipParent2{
+		GetPlaylistGeneratorItemsSkipParent2Zero,
+		GetPlaylistGeneratorItemsSkipParent2One,
+	}
+}
 func (e *GetPlaylistGeneratorItemsSkipParent2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -461,6 +477,111 @@ func (u GetPlaylistGeneratorItemsSkipParent) MarshalJSON() ([]byte, error) {
 	return nil, errors.New("could not marshal union type GetPlaylistGeneratorItemsSkipParent: all fields are null")
 }
 
+type GetPlaylistGeneratorItemsUseOriginalTitle2 string
+
+const (
+	GetPlaylistGeneratorItemsUseOriginalTitle2Zero GetPlaylistGeneratorItemsUseOriginalTitle2 = "0"
+	GetPlaylistGeneratorItemsUseOriginalTitle2One  GetPlaylistGeneratorItemsUseOriginalTitle2 = "1"
+)
+
+func (e GetPlaylistGeneratorItemsUseOriginalTitle2) ToPointer() *GetPlaylistGeneratorItemsUseOriginalTitle2 {
+	return &e
+}
+
+// GetPlaylistGeneratorItemsUseOriginalTitle2Values returns every known GetPlaylistGeneratorItemsUseOriginalTitle2 value in schema order.
+func GetPlaylistGeneratorItemsUseOriginalTitle2Values() []GetPlaylistGeneratorItemsUseOriginalTitle2 {
+	return []GetPlaylistGeneratorItemsUseOriginalTitle2{
+		GetPlaylistGeneratorItemsUseOriginalTitle2Zero,
+		GetPlaylistGeneratorItemsUseOriginalTitle2One,
+	}
+}
+func (e *GetPlaylistGeneratorItemsUseOriginalTitle2) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "0":
+		fallthrough
+	case "1":
+		*e = GetPlaylistGeneratorItemsUseOriginalTitle2(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for GetPlaylistGeneratorItemsUseOriginalTitle2: %v", v)
+	}
+}
+
+type GetPlaylistGeneratorItemsUseOriginalTitleType string
+
+const (
+	GetPlaylistGeneratorItemsUseOriginalTitleTypeBoolean                                    GetPlaylistGeneratorItemsUseOriginalTitleType = "boolean"
+	GetPlaylistGeneratorItemsUseOriginalTitleTypeGetPlaylistGeneratorItemsUseOriginalTitle2 GetPlaylistGeneratorItemsUseOriginalTitleType = "getPlaylistGeneratorItems_useOriginalTitle_2"
+)
+
+// GetPlaylistGeneratorItemsUseOriginalTitle - Whether to display the original title. Plex may return a boolean or the string '0' (false) or '1' (true).
+type GetPlaylistGeneratorItemsUseOriginalTitle struct {
+	Boolean                                    *bool                                       `queryParam:"inline" union:"member"`
+	GetPlaylistGeneratorItemsUseOriginalTitle2 *GetPlaylistGeneratorItemsUseOriginalTitle2 `queryParam:"inline" union:"member"`
+
+	Type GetPlaylistGeneratorItemsUseOriginalTitleType
+}
+
+func CreateGetPlaylistGeneratorItemsUseOriginalTitleBoolean(boolean bool) GetPlaylistGeneratorItemsUseOriginalTitle {
+	typ := GetPlaylistGeneratorItemsUseOriginalTitleTypeBoolean
+
+	return GetPlaylistGeneratorItemsUseOriginalTitle{
+		Boolean: &boolean,
+		Type:    typ,
+	}
+}
+
+func CreateGetPlaylistGeneratorItemsUseOriginalTitleGetPlaylistGeneratorItemsUseOriginalTitle2(getPlaylistGeneratorItemsUseOriginalTitle2 GetPlaylistGeneratorItemsUseOriginalTitle2) GetPlaylistGeneratorItemsUseOriginalTitle {
+	typ := GetPlaylistGeneratorItemsUseOriginalTitleTypeGetPlaylistGeneratorItemsUseOriginalTitle2
+
+	return GetPlaylistGeneratorItemsUseOriginalTitle{
+		GetPlaylistGeneratorItemsUseOriginalTitle2: &getPlaylistGeneratorItemsUseOriginalTitle2,
+		Type: typ,
+	}
+}
+
+func (u *GetPlaylistGeneratorItemsUseOriginalTitle) UnmarshalJSON(data []byte) (err error) {
+	previous := *u
+	*u = GetPlaylistGeneratorItemsUseOriginalTitle{}
+	defer func() {
+		if err != nil {
+			*u = previous
+		}
+	}()
+
+	var boolean bool = false
+	if err := utils.UnmarshalJSON(data, &boolean, "", true, nil); err == nil {
+		u.Boolean = &boolean
+		u.Type = GetPlaylistGeneratorItemsUseOriginalTitleTypeBoolean
+		return nil
+	}
+
+	var getPlaylistGeneratorItemsUseOriginalTitle2 GetPlaylistGeneratorItemsUseOriginalTitle2 = GetPlaylistGeneratorItemsUseOriginalTitle2("")
+	if err := utils.UnmarshalJSON(data, &getPlaylistGeneratorItemsUseOriginalTitle2, "", true, nil); err == nil {
+		u.GetPlaylistGeneratorItemsUseOriginalTitle2 = &getPlaylistGeneratorItemsUseOriginalTitle2
+		u.Type = GetPlaylistGeneratorItemsUseOriginalTitleTypeGetPlaylistGeneratorItemsUseOriginalTitle2
+		return nil
+	}
+
+	return fmt.Errorf("could not unmarshal `%s` into any supported union types for GetPlaylistGeneratorItemsUseOriginalTitle", string(data))
+}
+
+func (u GetPlaylistGeneratorItemsUseOriginalTitle) MarshalJSON() ([]byte, error) {
+	if u.Boolean != nil {
+		return utils.MarshalJSON(u.Boolean, "", true)
+	}
+
+	if u.GetPlaylistGeneratorItemsUseOriginalTitle2 != nil {
+		return utils.MarshalJSON(u.GetPlaylistGeneratorItemsUseOriginalTitle2, "", true)
+	}
+
+	return nil, errors.New("could not marshal union type GetPlaylistGeneratorItemsUseOriginalTitle: all fields are null")
+}
+
 // ProcessingState - The state of processing if this generator is part of an optimizer playlist
 type ProcessingState string
 
@@ -475,6 +596,18 @@ const (
 
 func (e ProcessingState) ToPointer() *ProcessingState {
 	return &e
+}
+
+// ProcessingStateValues returns every known ProcessingState value in schema order.
+func ProcessingStateValues() []ProcessingState {
+	return []ProcessingState{
+		ProcessingStateProcessed,
+		ProcessingStateCompleted,
+		ProcessingStateTombstoned,
+		ProcessingStateDisabled,
+		ProcessingStateError,
+		ProcessingStatePending,
+	}
 }
 func (e *ProcessingState) UnmarshalJSON(data []byte) error {
 	var v string
@@ -520,6 +653,24 @@ const (
 
 func (e ProcessingStateContext) ToPointer() *ProcessingStateContext {
 	return &e
+}
+
+// ProcessingStateContextValues returns every known ProcessingStateContext value in schema order.
+func ProcessingStateContextValues() []ProcessingStateContext {
+	return []ProcessingStateContext{
+		ProcessingStateContextGood,
+		ProcessingStateContextSourceFileUnavailable,
+		ProcessingStateContextSourceFileMetadataError,
+		ProcessingStateContextClientProfileError,
+		ProcessingStateContextIoError,
+		ProcessingStateContextTranscoderError,
+		ProcessingStateContextUnknownError,
+		ProcessingStateContextMediaAnalysisError,
+		ProcessingStateContextDownloadFailed,
+		ProcessingStateContextAccessDenied,
+		ProcessingStateContextCannotTranscode,
+		ProcessingStateContextCodecInstallError,
+	}
 }
 func (e *ProcessingStateContext) UnmarshalJSON(data []byte) error {
 	var v string
@@ -711,8 +862,8 @@ type GetPlaylistGeneratorItemsMetadata struct {
 	TitleSort *string `json:"titleSort,omitempty"`
 	// In units of seconds since the epoch, returns the time at which the item was last changed (e.g. had its metadata updated).
 	UpdatedAt *int64 `json:"updatedAt,omitempty"`
-	// Whether to display the original title.
-	UseOriginalTitle *bool `json:"useOriginalTitle,omitempty"`
+	// Whether to display the original title. Plex may return a boolean or the string '0' (false) or '1' (true).
+	UseOriginalTitle *GetPlaylistGeneratorItemsUseOriginalTitle `json:"useOriginalTitle,omitempty"`
 	// When the user has rated an item, this contains the user rating
 	UserRating *float32 `json:"userRating,omitempty"`
 	// When a users has completed watched or listened to an item, this attribute contains the number of consumptions.
@@ -1288,7 +1439,7 @@ func (g *GetPlaylistGeneratorItemsMetadata) GetUpdatedAt() *int64 {
 	return g.UpdatedAt
 }
 
-func (g *GetPlaylistGeneratorItemsMetadata) GetUseOriginalTitle() *bool {
+func (g *GetPlaylistGeneratorItemsMetadata) GetUseOriginalTitle() *GetPlaylistGeneratorItemsUseOriginalTitle {
 	if g == nil {
 		return nil
 	}

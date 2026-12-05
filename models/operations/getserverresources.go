@@ -57,6 +57,14 @@ const (
 func (e IncludeHTTPS) ToPointer() *IncludeHTTPS {
 	return &e
 }
+
+// IncludeHTTPSValues returns every known IncludeHTTPS value in schema order.
+func IncludeHTTPSValues() []IncludeHTTPS {
+	return []IncludeHTTPS{
+		IncludeHTTPSFalse,
+		IncludeHTTPSTrue,
+	}
+}
 func (e *IncludeHTTPS) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -85,6 +93,14 @@ const (
 func (e IncludeRelay) ToPointer() *IncludeRelay {
 	return &e
 }
+
+// IncludeRelayValues returns every known IncludeRelay value in schema order.
+func IncludeRelayValues() []IncludeRelay {
+	return []IncludeRelay{
+		IncludeRelayFalse,
+		IncludeRelayTrue,
+	}
+}
 func (e *IncludeRelay) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -111,6 +127,14 @@ const (
 
 func (e IncludeIPv6) ToPointer() *IncludeIPv6 {
 	return &e
+}
+
+// IncludeIPv6Values returns every known IncludeIPv6 value in schema order.
+func IncludeIPv6Values() []IncludeIPv6 {
+	return []IncludeIPv6{
+		IncludeIPv6False,
+		IncludeIPv6True,
+	}
 }
 func (e *IncludeIPv6) UnmarshalJSON(data []byte) error {
 	var v int

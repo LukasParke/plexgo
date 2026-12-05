@@ -20,6 +20,15 @@ const (
 func (e AutoSelectSubtitle) ToPointer() *AutoSelectSubtitle {
 	return &e
 }
+
+// AutoSelectSubtitleValues returns every known AutoSelectSubtitle value in schema order.
+func AutoSelectSubtitleValues() []AutoSelectSubtitle {
+	return []AutoSelectSubtitle{
+		AutoSelectSubtitleManuallySelected,
+		AutoSelectSubtitleShownWithForeignAudio,
+		AutoSelectSubtitleAlwaysEnabled,
+	}
+}
 func (e *AutoSelectSubtitle) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -50,6 +59,16 @@ const (
 
 func (e DefaultAudioAccessibility) ToPointer() *DefaultAudioAccessibility {
 	return &e
+}
+
+// DefaultAudioAccessibilityValues returns every known DefaultAudioAccessibility value in schema order.
+func DefaultAudioAccessibilityValues() []DefaultAudioAccessibility {
+	return []DefaultAudioAccessibility{
+		DefaultAudioAccessibilityPreferNonAccessibility,
+		DefaultAudioAccessibilityPreferAccessibility,
+		DefaultAudioAccessibilityOnlyAccessibility,
+		DefaultAudioAccessibilityOnlyNonAccessibility,
+	}
 }
 func (e *DefaultAudioAccessibility) UnmarshalJSON(data []byte) error {
 	var v int
@@ -84,6 +103,16 @@ const (
 func (e DefaultSubtitleAccessibility) ToPointer() *DefaultSubtitleAccessibility {
 	return &e
 }
+
+// DefaultSubtitleAccessibilityValues returns every known DefaultSubtitleAccessibility value in schema order.
+func DefaultSubtitleAccessibilityValues() []DefaultSubtitleAccessibility {
+	return []DefaultSubtitleAccessibility{
+		DefaultSubtitleAccessibilityPreferNonSdh,
+		DefaultSubtitleAccessibilityPreferSdh,
+		DefaultSubtitleAccessibilityOnlySdh,
+		DefaultSubtitleAccessibilityOnlyNonSdh,
+	}
+}
 func (e *DefaultSubtitleAccessibility) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -116,6 +145,16 @@ const (
 
 func (e DefaultSubtitleForced) ToPointer() *DefaultSubtitleForced {
 	return &e
+}
+
+// DefaultSubtitleForcedValues returns every known DefaultSubtitleForced value in schema order.
+func DefaultSubtitleForcedValues() []DefaultSubtitleForced {
+	return []DefaultSubtitleForced{
+		DefaultSubtitleForcedPreferNonForced,
+		DefaultSubtitleForcedPreferForced,
+		DefaultSubtitleForcedOnlyForced,
+		DefaultSubtitleForcedOnlyNonForced,
+	}
 }
 func (e *DefaultSubtitleForced) UnmarshalJSON(data []byte) error {
 	var v int
@@ -150,6 +189,16 @@ const (
 func (e MediaReviewsVisibility) ToPointer() *MediaReviewsVisibility {
 	return &e
 }
+
+// MediaReviewsVisibilityValues returns every known MediaReviewsVisibility value in schema order.
+func MediaReviewsVisibilityValues() []MediaReviewsVisibility {
+	return []MediaReviewsVisibility{
+		MediaReviewsVisibilityNoOne,
+		MediaReviewsVisibilityCriticsOnly,
+		MediaReviewsVisibilityPlexUsersOnly,
+		MediaReviewsVisibilityPlexUsersAndCritics,
+	}
+}
 func (e *MediaReviewsVisibility) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -182,6 +231,16 @@ const (
 
 func (e WatchedIndicator) ToPointer() *WatchedIndicator {
 	return &e
+}
+
+// WatchedIndicatorValues returns every known WatchedIndicator value in schema order.
+func WatchedIndicatorValues() []WatchedIndicator {
+	return []WatchedIndicator{
+		WatchedIndicatorNone,
+		WatchedIndicatorMoviesAndTvShows,
+		WatchedIndicatorMovies,
+		WatchedIndicatorTvShows,
+	}
 }
 func (e *WatchedIndicator) UnmarshalJSON(data []byte) error {
 	var v int

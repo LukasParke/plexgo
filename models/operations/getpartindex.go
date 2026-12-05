@@ -134,6 +134,13 @@ const (
 func (e Index) ToPointer() *Index {
 	return &e
 }
+
+// IndexValues returns every known Index value in schema order.
+func IndexValues() []Index {
+	return []Index{
+		IndexSd,
+	}
+}
 func (e *Index) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

@@ -133,6 +133,13 @@ const (
 func (e QueryParamType) ToPointer() *QueryParamType {
 	return &e
 }
+
+// QueryParamTypeValues returns every known QueryParamType value in schema order.
+func QueryParamTypeValues() []QueryParamType {
+	return []QueryParamType{
+		QueryParamTypeDelegation,
+	}
+}
 func (e *QueryParamType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -156,6 +163,13 @@ const (
 
 func (e Scope) ToPointer() *Scope {
 	return &e
+}
+
+// ScopeValues returns every known Scope value in schema order.
+func ScopeValues() []Scope {
+	return []Scope{
+		ScopeAll,
+	}
 }
 func (e *Scope) UnmarshalJSON(data []byte) error {
 	var v string

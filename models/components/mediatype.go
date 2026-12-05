@@ -49,6 +49,27 @@ const (
 func (e MediaType) ToPointer() *MediaType {
 	return &e
 }
+
+// MediaTypeValues returns every known MediaType value in schema order.
+func MediaTypeValues() []MediaType {
+	return []MediaType{
+		MediaTypeMovie,
+		MediaTypeTvShow,
+		MediaTypeSeason,
+		MediaTypeEpisode,
+		MediaTypeTrailer,
+		MediaTypePerson,
+		MediaTypeArtist,
+		MediaTypeAlbum,
+		MediaTypeTrack,
+		MediaTypeClip,
+		MediaTypePhoto,
+		MediaTypePhotoAlbum,
+		MediaTypePlaylist,
+		MediaTypePlaylistFolder,
+		MediaTypeCollection,
+	}
+}
 func (e *MediaType) UnmarshalJSON(data []byte) error {
 	var v int64
 	if err := json.Unmarshal(data, &v); err != nil {

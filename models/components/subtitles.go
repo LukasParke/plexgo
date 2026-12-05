@@ -22,6 +22,19 @@ const (
 func (e Subtitles) ToPointer() *Subtitles {
 	return &e
 }
+
+// SubtitlesValues returns every known Subtitles value in schema order.
+func SubtitlesValues() []Subtitles {
+	return []Subtitles{
+		SubtitlesAuto,
+		SubtitlesBurn,
+		SubtitlesNone,
+		SubtitlesSidecar,
+		SubtitlesEmbedded,
+		SubtitlesSegmented,
+		SubtitlesUnknown,
+	}
+}
 func (e *Subtitles) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

@@ -18,6 +18,15 @@ const (
 func (e AdvancedSubtitles) ToPointer() *AdvancedSubtitles {
 	return &e
 }
+
+// AdvancedSubtitlesValues returns every known AdvancedSubtitles value in schema order.
+func AdvancedSubtitlesValues() []AdvancedSubtitles {
+	return []AdvancedSubtitles{
+		AdvancedSubtitlesBurn,
+		AdvancedSubtitlesText,
+		AdvancedSubtitlesUnknown,
+	}
+}
 func (e *AdvancedSubtitles) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

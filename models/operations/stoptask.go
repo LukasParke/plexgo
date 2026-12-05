@@ -154,6 +154,34 @@ const (
 func (e ButlerTask) ToPointer() *ButlerTask {
 	return &e
 }
+
+// ButlerTaskValues returns every known ButlerTask value in schema order.
+func ButlerTaskValues() []ButlerTask {
+	return []ButlerTask{
+		ButlerTaskAutomaticUpdates,
+		ButlerTaskBackupDatabase,
+		ButlerTaskButlerTaskGenerateAdMarkers,
+		ButlerTaskButlerTaskGenerateCreditsMarkers,
+		ButlerTaskButlerTaskGenerateIntroMarkers,
+		ButlerTaskButlerTaskGenerateVoiceActivity,
+		ButlerTaskCleanOldBundles,
+		ButlerTaskCleanOldCacheFiles,
+		ButlerTaskDeepMediaAnalysis,
+		ButlerTaskGarbageCollectBlobs,
+		ButlerTaskGarbageCollectLibraryMedia,
+		ButlerTaskGenerateBlurHashes,
+		ButlerTaskGenerateChapterThumbs,
+		ButlerTaskGenerateMediaIndexFiles,
+		ButlerTaskLoudnessAnalysis,
+		ButlerTaskMusicAnalysis,
+		ButlerTaskOptimizeDatabase,
+		ButlerTaskRefreshEpgGuides,
+		ButlerTaskRefreshLibraries,
+		ButlerTaskRefreshLocalMedia,
+		ButlerTaskRefreshPeriodicMetadata,
+		ButlerTaskUpgradeMediaAnalysis,
+	}
+}
 func (e *ButlerTask) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

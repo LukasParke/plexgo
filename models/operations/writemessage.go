@@ -142,6 +142,17 @@ const (
 func (e Level) ToPointer() *Level {
 	return &e
 }
+
+// LevelValues returns every known Level value in schema order.
+func LevelValues() []Level {
+	return []Level{
+		LevelZero,
+		LevelOne,
+		LevelTwo,
+		LevelThree,
+		LevelFour,
+	}
+}
 func (e *Level) UnmarshalJSON(data []byte) error {
 	var v int64
 	if err := json.Unmarshal(data, &v); err != nil {

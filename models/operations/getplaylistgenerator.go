@@ -265,6 +265,14 @@ const (
 func (e GetPlaylistGeneratorType) ToPointer() *GetPlaylistGeneratorType {
 	return &e
 }
+
+// GetPlaylistGeneratorTypeValues returns every known GetPlaylistGeneratorType value in schema order.
+func GetPlaylistGeneratorTypeValues() []GetPlaylistGeneratorType {
+	return []GetPlaylistGeneratorType{
+		GetPlaylistGeneratorTypeMinus1,
+		GetPlaylistGeneratorTypeFortyTwo,
+	}
+}
 func (e *GetPlaylistGeneratorType) UnmarshalJSON(data []byte) error {
 	var v int64
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -325,6 +333,18 @@ const (
 func (e AdvancedSubtitles) ToPointer() *AdvancedSubtitles {
 	return &e
 }
+
+// AdvancedSubtitlesValues returns every known AdvancedSubtitles value in schema order.
+func AdvancedSubtitlesValues() []AdvancedSubtitles {
+	return []AdvancedSubtitles{
+		AdvancedSubtitlesAuto,
+		AdvancedSubtitlesBurn,
+		AdvancedSubtitlesNone,
+		AdvancedSubtitlesSidecar,
+		AdvancedSubtitlesEmbedded,
+		AdvancedSubtitlesSegmented,
+	}
+}
 func (e *AdvancedSubtitles) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -362,6 +382,18 @@ const (
 
 func (e GetPlaylistGeneratorSubtitles) ToPointer() *GetPlaylistGeneratorSubtitles {
 	return &e
+}
+
+// GetPlaylistGeneratorSubtitlesValues returns every known GetPlaylistGeneratorSubtitles value in schema order.
+func GetPlaylistGeneratorSubtitlesValues() []GetPlaylistGeneratorSubtitles {
+	return []GetPlaylistGeneratorSubtitles{
+		GetPlaylistGeneratorSubtitlesAuto,
+		GetPlaylistGeneratorSubtitlesBurn,
+		GetPlaylistGeneratorSubtitlesNone,
+		GetPlaylistGeneratorSubtitlesSidecar,
+		GetPlaylistGeneratorSubtitlesEmbedded,
+		GetPlaylistGeneratorSubtitlesSegmented,
+	}
 }
 func (e *GetPlaylistGeneratorSubtitles) UnmarshalJSON(data []byte) error {
 	var v string
@@ -560,6 +592,14 @@ const (
 func (e GetPlaylistGeneratorScope) ToPointer() *GetPlaylistGeneratorScope {
 	return &e
 }
+
+// GetPlaylistGeneratorScopeValues returns every known GetPlaylistGeneratorScope value in schema order.
+func GetPlaylistGeneratorScopeValues() []GetPlaylistGeneratorScope {
+	return []GetPlaylistGeneratorScope{
+		GetPlaylistGeneratorScopeAll,
+		GetPlaylistGeneratorScopeCount,
+	}
+}
 func (e *GetPlaylistGeneratorScope) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -615,6 +655,15 @@ const (
 
 func (e GetPlaylistGeneratorState) ToPointer() *GetPlaylistGeneratorState {
 	return &e
+}
+
+// GetPlaylistGeneratorStateValues returns every known GetPlaylistGeneratorState value in schema order.
+func GetPlaylistGeneratorStateValues() []GetPlaylistGeneratorState {
+	return []GetPlaylistGeneratorState{
+		GetPlaylistGeneratorStatePending,
+		GetPlaylistGeneratorStateComplete,
+		GetPlaylistGeneratorStateFailed,
+	}
 }
 func (e *GetPlaylistGeneratorState) UnmarshalJSON(data []byte) error {
 	var v string

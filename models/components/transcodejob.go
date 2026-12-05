@@ -16,6 +16,13 @@ const (
 func (e TranscodeJobType) ToPointer() *TranscodeJobType {
 	return &e
 }
+
+// TranscodeJobTypeValues returns every known TranscodeJobType value in schema order.
+func TranscodeJobTypeValues() []TranscodeJobType {
+	return []TranscodeJobType{
+		TranscodeJobTypeTranscode,
+	}
+}
 func (e *TranscodeJobType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

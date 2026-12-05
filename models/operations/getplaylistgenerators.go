@@ -259,6 +259,14 @@ const (
 func (e GetPlaylistGeneratorsType) ToPointer() *GetPlaylistGeneratorsType {
 	return &e
 }
+
+// GetPlaylistGeneratorsTypeValues returns every known GetPlaylistGeneratorsType value in schema order.
+func GetPlaylistGeneratorsTypeValues() []GetPlaylistGeneratorsType {
+	return []GetPlaylistGeneratorsType{
+		GetPlaylistGeneratorsTypeMinus1,
+		GetPlaylistGeneratorsTypeFortyTwo,
+	}
+}
 func (e *GetPlaylistGeneratorsType) UnmarshalJSON(data []byte) error {
 	var v int64
 	if err := json.Unmarshal(data, &v); err != nil {

@@ -308,6 +308,15 @@ const (
 func (e MailingListStatus) ToPointer() *MailingListStatus {
 	return &e
 }
+
+// MailingListStatusValues returns every known MailingListStatus value in schema order.
+func MailingListStatusValues() []MailingListStatus {
+	return []MailingListStatus{
+		MailingListStatusActive,
+		MailingListStatusUnsubscribed,
+		MailingListStatusRemoved,
+	}
+}
 func (e *MailingListStatus) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -335,6 +344,14 @@ const (
 
 func (e Status) ToPointer() *Status {
 	return &e
+}
+
+// StatusValues returns every known Status value in schema order.
+func StatusValues() []Status {
+	return []Status{
+		StatusOnline,
+		StatusOffline,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -401,6 +418,14 @@ const (
 
 func (e PostUsersSignInDataStatus) ToPointer() *PostUsersSignInDataStatus {
 	return &e
+}
+
+// PostUsersSignInDataStatusValues returns every known PostUsersSignInDataStatus value in schema order.
+func PostUsersSignInDataStatusValues() []PostUsersSignInDataStatus {
+	return []PostUsersSignInDataStatus{
+		PostUsersSignInDataStatusInactive,
+		PostUsersSignInDataStatusActive,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -482,6 +507,14 @@ const (
 
 func (e PostUsersSignInDataAuthenticationStatus) ToPointer() *PostUsersSignInDataAuthenticationStatus {
 	return &e
+}
+
+// PostUsersSignInDataAuthenticationStatusValues returns every known PostUsersSignInDataAuthenticationStatus value in schema order.
+func PostUsersSignInDataAuthenticationStatusValues() []PostUsersSignInDataAuthenticationStatus {
+	return []PostUsersSignInDataAuthenticationStatus{
+		PostUsersSignInDataAuthenticationStatusInactive,
+		PostUsersSignInDataAuthenticationStatusActive,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -582,6 +615,13 @@ const (
 
 func (e PostUsersSignInDataState) ToPointer() *PostUsersSignInDataState {
 	return &e
+}
+
+// PostUsersSignInDataStateValues returns every known PostUsersSignInDataState value in schema order.
+func PostUsersSignInDataStateValues() []PostUsersSignInDataState {
+	return []PostUsersSignInDataState{
+		PostUsersSignInDataStateEnded,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

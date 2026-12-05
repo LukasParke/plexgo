@@ -1,4 +1,4 @@
-speakeasyVersion: 1.802.0
+speakeasyVersion: 1.813.4
 sources:
     my-source:
         sourceNamespace: my-source
@@ -9,8 +9,8 @@ sources:
             - main
     plexapi:
         sourceNamespace: plexapi
-        sourceRevisionDigest: sha256:819d362ea57eb3823f76d78e46d32cec8a343015acfe36d1592b8bfe41bb3a2d
-        sourceBlobDigest: sha256:a2a17e7db80eaf2c62ab19629b757626014a7dc3e1fde72efbe6f420ec48d6b3
+        sourceRevisionDigest: sha256:1394243d34818d135407fddf6eb1de24e16e17ab182abc47f698c991c6929df9
+        sourceBlobDigest: sha256:4e67db0a974d44e29f5377a89fd898900946ee5a04a714533216ed79769ae56c
         tags:
             - latest
             - 1.1.1
@@ -18,10 +18,10 @@ targets:
     plexgo:
         source: plexapi
         sourceNamespace: plexapi
-        sourceRevisionDigest: sha256:819d362ea57eb3823f76d78e46d32cec8a343015acfe36d1592b8bfe41bb3a2d
-        sourceBlobDigest: sha256:a2a17e7db80eaf2c62ab19629b757626014a7dc3e1fde72efbe6f420ec48d6b3
+        sourceRevisionDigest: sha256:1394243d34818d135407fddf6eb1de24e16e17ab182abc47f698c991c6929df9
+        sourceBlobDigest: sha256:4e67db0a974d44e29f5377a89fd898900946ee5a04a714533216ed79769ae56c
         codeSamplesNamespace: code-samples-go-plexgo
-        codeSamplesRevisionDigest: sha256:3e402a850baa4a197ab283b9b310d837003b486575625dcaac8089f5530e1f0e
+        codeSamplesRevisionDigest: sha256:952bbec043253c6124588a4531ebcc601969ecbf1cf896ce3fc25f035300877f
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

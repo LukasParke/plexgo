@@ -20,6 +20,14 @@ const (
 func (e BitrateMode) ToPointer() *BitrateMode {
 	return &e
 }
+
+// BitrateModeValues returns every known BitrateMode value in schema order.
+func BitrateModeValues() []BitrateMode {
+	return []BitrateMode{
+		BitrateModeCbr,
+		BitrateModeVbr,
+	}
+}
 func (e *BitrateMode) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -45,6 +53,14 @@ const (
 
 func (e CanAutoSync2) ToPointer() *CanAutoSync2 {
 	return &e
+}
+
+// CanAutoSync2Values returns every known CanAutoSync2 value in schema order.
+func CanAutoSync2Values() []CanAutoSync2 {
+	return []CanAutoSync2{
+		CanAutoSync2Zero,
+		CanAutoSync2One,
+	}
 }
 func (e *CanAutoSync2) UnmarshalJSON(data []byte) error {
 	var v string
@@ -285,6 +301,14 @@ const (
 func (e PerfectMatch2) ToPointer() *PerfectMatch2 {
 	return &e
 }
+
+// PerfectMatch2Values returns every known PerfectMatch2 value in schema order.
+func PerfectMatch2Values() []PerfectMatch2 {
+	return []PerfectMatch2{
+		PerfectMatch2Zero,
+		PerfectMatch2One,
+	}
+}
 func (e *PerfectMatch2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -387,6 +411,15 @@ const (
 func (e StreamType) ToPointer() *StreamType {
 	return &e
 }
+
+// StreamTypeValues returns every known StreamType value in schema order.
+func StreamTypeValues() []StreamType {
+	return []StreamType{
+		StreamTypeVideo,
+		StreamTypeAudio,
+		StreamTypeSubtitle,
+	}
+}
 func (e *StreamType) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -414,6 +447,14 @@ const (
 
 func (e Timed2) ToPointer() *Timed2 {
 	return &e
+}
+
+// Timed2Values returns every known Timed2 value in schema order.
+func Timed2Values() []Timed2 {
+	return []Timed2{
+		Timed2Zero,
+		Timed2One,
+	}
 }
 func (e *Timed2) UnmarshalJSON(data []byte) error {
 	var v string
@@ -511,6 +552,14 @@ const (
 
 func (e Transient2) ToPointer() *Transient2 {
 	return &e
+}
+
+// Transient2Values returns every known Transient2 value in schema order.
+func Transient2Values() []Transient2 {
+	return []Transient2{
+		Transient2Zero,
+		Transient2One,
+	}
 }
 func (e *Transient2) UnmarshalJSON(data []byte) error {
 	var v string

@@ -298,6 +298,17 @@ const (
 func (e CreateMarkerType) ToPointer() *CreateMarkerType {
 	return &e
 }
+
+// CreateMarkerTypeValues returns every known CreateMarkerType value in schema order.
+func CreateMarkerTypeValues() []CreateMarkerType {
+	return []CreateMarkerType{
+		CreateMarkerTypeIntro,
+		CreateMarkerTypeCommercial,
+		CreateMarkerTypeBookmark,
+		CreateMarkerTypeResume,
+		CreateMarkerTypeCredit,
+	}
+}
 func (e *CreateMarkerType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

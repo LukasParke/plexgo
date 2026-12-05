@@ -154,6 +154,34 @@ const (
 func (e PathParamButlerTask) ToPointer() *PathParamButlerTask {
 	return &e
 }
+
+// PathParamButlerTaskValues returns every known PathParamButlerTask value in schema order.
+func PathParamButlerTaskValues() []PathParamButlerTask {
+	return []PathParamButlerTask{
+		PathParamButlerTaskAutomaticUpdates,
+		PathParamButlerTaskBackupDatabase,
+		PathParamButlerTaskButlerTaskGenerateAdMarkers,
+		PathParamButlerTaskButlerTaskGenerateCreditsMarkers,
+		PathParamButlerTaskButlerTaskGenerateIntroMarkers,
+		PathParamButlerTaskButlerTaskGenerateVoiceActivity,
+		PathParamButlerTaskCleanOldBundles,
+		PathParamButlerTaskCleanOldCacheFiles,
+		PathParamButlerTaskDeepMediaAnalysis,
+		PathParamButlerTaskGarbageCollectBlobs,
+		PathParamButlerTaskGarbageCollectLibraryMedia,
+		PathParamButlerTaskGenerateBlurHashes,
+		PathParamButlerTaskGenerateChapterThumbs,
+		PathParamButlerTaskGenerateMediaIndexFiles,
+		PathParamButlerTaskLoudnessAnalysis,
+		PathParamButlerTaskMusicAnalysis,
+		PathParamButlerTaskOptimizeDatabase,
+		PathParamButlerTaskRefreshEpgGuides,
+		PathParamButlerTaskRefreshLibraries,
+		PathParamButlerTaskRefreshLocalMedia,
+		PathParamButlerTaskRefreshPeriodicMetadata,
+		PathParamButlerTaskUpgradeMediaAnalysis,
+	}
+}
 func (e *PathParamButlerTask) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

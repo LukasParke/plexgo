@@ -18,6 +18,15 @@ const (
 func (e Location) ToPointer() *Location {
 	return &e
 }
+
+// LocationValues returns every known Location value in schema order.
+func LocationValues() []Location {
+	return []Location{
+		LocationLan,
+		LocationWan,
+		LocationCellular,
+	}
+}
 func (e *Location) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

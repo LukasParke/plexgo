@@ -138,6 +138,18 @@ const (
 func (e Element) ToPointer() *Element {
 	return &e
 }
+
+// ElementValues returns every known Element value in schema order.
+func ElementValues() []Element {
+	return []Element{
+		ElementThumb,
+		ElementArt,
+		ElementClearLogo,
+		ElementBanner,
+		ElementPoster,
+		ElementTheme,
+	}
+}
 func (e *Element) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

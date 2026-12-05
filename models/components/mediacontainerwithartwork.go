@@ -17,6 +17,13 @@ const (
 func (e MediaContainerWithArtworkType) ToPointer() *MediaContainerWithArtworkType {
 	return &e
 }
+
+// MediaContainerWithArtworkTypeValues returns every known MediaContainerWithArtworkType value in schema order.
+func MediaContainerWithArtworkTypeValues() []MediaContainerWithArtworkType {
+	return []MediaContainerWithArtworkType{
+		MediaContainerWithArtworkTypeImage,
+	}
+}
 func (e *MediaContainerWithArtworkType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

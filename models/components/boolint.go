@@ -17,6 +17,14 @@ const (
 func (e BoolInt) ToPointer() *BoolInt {
 	return &e
 }
+
+// BoolIntValues returns every known BoolInt value in schema order.
+func BoolIntValues() []BoolInt {
+	return []BoolInt{
+		BoolIntFalse,
+		BoolIntTrue,
+	}
+}
 func (e *BoolInt) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {

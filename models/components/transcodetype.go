@@ -19,6 +19,16 @@ const (
 func (e TranscodeType) ToPointer() *TranscodeType {
 	return &e
 }
+
+// TranscodeTypeValues returns every known TranscodeType value in schema order.
+func TranscodeTypeValues() []TranscodeType {
+	return []TranscodeType{
+		TranscodeTypeVideo,
+		TranscodeTypeMusic,
+		TranscodeTypeAudio,
+		TranscodeTypeSubtitles,
+	}
+}
 func (e *TranscodeType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

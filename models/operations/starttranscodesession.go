@@ -135,6 +135,14 @@ const (
 func (e Extension) ToPointer() *Extension {
 	return &e
 }
+
+// ExtensionValues returns every known Extension value in schema order.
+func ExtensionValues() []Extension {
+	return []Extension{
+		ExtensionM3u8,
+		ExtensionMpd,
+	}
+}
 func (e *Extension) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -162,6 +170,15 @@ const (
 
 func (e StartTranscodeSessionQueryParamLocation) ToPointer() *StartTranscodeSessionQueryParamLocation {
 	return &e
+}
+
+// StartTranscodeSessionQueryParamLocationValues returns every known StartTranscodeSessionQueryParamLocation value in schema order.
+func StartTranscodeSessionQueryParamLocationValues() []StartTranscodeSessionQueryParamLocation {
+	return []StartTranscodeSessionQueryParamLocation{
+		StartTranscodeSessionQueryParamLocationLan,
+		StartTranscodeSessionQueryParamLocationWan,
+		StartTranscodeSessionQueryParamLocationCellular,
+	}
 }
 func (e *StartTranscodeSessionQueryParamLocation) UnmarshalJSON(data []byte) error {
 	var v string
@@ -192,6 +209,15 @@ const (
 
 func (e StartTranscodeSessionQueryParamProtocol) ToPointer() *StartTranscodeSessionQueryParamProtocol {
 	return &e
+}
+
+// StartTranscodeSessionQueryParamProtocolValues returns every known StartTranscodeSessionQueryParamProtocol value in schema order.
+func StartTranscodeSessionQueryParamProtocolValues() []StartTranscodeSessionQueryParamProtocol {
+	return []StartTranscodeSessionQueryParamProtocol{
+		StartTranscodeSessionQueryParamProtocolHTTP,
+		StartTranscodeSessionQueryParamProtocolHls,
+		StartTranscodeSessionQueryParamProtocolDash,
+	}
 }
 func (e *StartTranscodeSessionQueryParamProtocol) UnmarshalJSON(data []byte) error {
 	var v string
@@ -226,6 +252,19 @@ const (
 
 func (e StartTranscodeSessionQueryParamSubtitles) ToPointer() *StartTranscodeSessionQueryParamSubtitles {
 	return &e
+}
+
+// StartTranscodeSessionQueryParamSubtitlesValues returns every known StartTranscodeSessionQueryParamSubtitles value in schema order.
+func StartTranscodeSessionQueryParamSubtitlesValues() []StartTranscodeSessionQueryParamSubtitles {
+	return []StartTranscodeSessionQueryParamSubtitles{
+		StartTranscodeSessionQueryParamSubtitlesAuto,
+		StartTranscodeSessionQueryParamSubtitlesBurn,
+		StartTranscodeSessionQueryParamSubtitlesNone,
+		StartTranscodeSessionQueryParamSubtitlesSidecar,
+		StartTranscodeSessionQueryParamSubtitlesEmbedded,
+		StartTranscodeSessionQueryParamSubtitlesSegmented,
+		StartTranscodeSessionQueryParamSubtitlesUnknown,
+	}
 }
 func (e *StartTranscodeSessionQueryParamSubtitles) UnmarshalJSON(data []byte) error {
 	var v string

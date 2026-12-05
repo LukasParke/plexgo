@@ -19,6 +19,14 @@ const (
 func (e SessionLocation) ToPointer() *SessionLocation {
 	return &e
 }
+
+// SessionLocationValues returns every known SessionLocation value in schema order.
+func SessionLocationValues() []SessionLocation {
+	return []SessionLocation{
+		SessionLocationLan,
+		SessionLocationWan,
+	}
+}
 func (e *SessionLocation) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

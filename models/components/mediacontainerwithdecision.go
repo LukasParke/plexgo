@@ -31,6 +31,14 @@ const (
 func (e HasVoiceActivity2) ToPointer() *HasVoiceActivity2 {
 	return &e
 }
+
+// HasVoiceActivity2Values returns every known HasVoiceActivity2 value in schema order.
+func HasVoiceActivity2Values() []HasVoiceActivity2 {
+	return []HasVoiceActivity2{
+		HasVoiceActivity2Zero,
+		HasVoiceActivity2One,
+	}
+}
 func (e *HasVoiceActivity2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -129,6 +137,14 @@ const (
 func (e MediaContainerWithDecisionOptimizedForStreaming) ToPointer() *MediaContainerWithDecisionOptimizedForStreaming {
 	return &e
 }
+
+// MediaContainerWithDecisionOptimizedForStreamingValues returns every known MediaContainerWithDecisionOptimizedForStreaming value in schema order.
+func MediaContainerWithDecisionOptimizedForStreamingValues() []MediaContainerWithDecisionOptimizedForStreaming {
+	return []MediaContainerWithDecisionOptimizedForStreaming{
+		MediaContainerWithDecisionOptimizedForStreamingZero,
+		MediaContainerWithDecisionOptimizedForStreamingOne,
+	}
+}
 func (e *MediaContainerWithDecisionOptimizedForStreaming) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -156,6 +172,14 @@ const (
 func (e MediaContainerWithDecisionBitrateMode) ToPointer() *MediaContainerWithDecisionBitrateMode {
 	return &e
 }
+
+// MediaContainerWithDecisionBitrateModeValues returns every known MediaContainerWithDecisionBitrateMode value in schema order.
+func MediaContainerWithDecisionBitrateModeValues() []MediaContainerWithDecisionBitrateMode {
+	return []MediaContainerWithDecisionBitrateMode{
+		MediaContainerWithDecisionBitrateModeCbr,
+		MediaContainerWithDecisionBitrateModeVbr,
+	}
+}
 func (e *MediaContainerWithDecisionBitrateMode) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -181,6 +205,14 @@ const (
 
 func (e MediaContainerWithDecisionCanAutoSync2) ToPointer() *MediaContainerWithDecisionCanAutoSync2 {
 	return &e
+}
+
+// MediaContainerWithDecisionCanAutoSync2Values returns every known MediaContainerWithDecisionCanAutoSync2 value in schema order.
+func MediaContainerWithDecisionCanAutoSync2Values() []MediaContainerWithDecisionCanAutoSync2 {
+	return []MediaContainerWithDecisionCanAutoSync2{
+		MediaContainerWithDecisionCanAutoSync2Zero,
+		MediaContainerWithDecisionCanAutoSync2One,
+	}
 }
 func (e *MediaContainerWithDecisionCanAutoSync2) UnmarshalJSON(data []byte) error {
 	var v string
@@ -421,6 +453,14 @@ const (
 func (e MediaContainerWithDecisionPerfectMatch2) ToPointer() *MediaContainerWithDecisionPerfectMatch2 {
 	return &e
 }
+
+// MediaContainerWithDecisionPerfectMatch2Values returns every known MediaContainerWithDecisionPerfectMatch2 value in schema order.
+func MediaContainerWithDecisionPerfectMatch2Values() []MediaContainerWithDecisionPerfectMatch2 {
+	return []MediaContainerWithDecisionPerfectMatch2{
+		MediaContainerWithDecisionPerfectMatch2Zero,
+		MediaContainerWithDecisionPerfectMatch2One,
+	}
+}
 func (e *MediaContainerWithDecisionPerfectMatch2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -523,6 +563,15 @@ const (
 func (e MediaContainerWithDecisionStreamType) ToPointer() *MediaContainerWithDecisionStreamType {
 	return &e
 }
+
+// MediaContainerWithDecisionStreamTypeValues returns every known MediaContainerWithDecisionStreamType value in schema order.
+func MediaContainerWithDecisionStreamTypeValues() []MediaContainerWithDecisionStreamType {
+	return []MediaContainerWithDecisionStreamType{
+		MediaContainerWithDecisionStreamTypeVideo,
+		MediaContainerWithDecisionStreamTypeAudio,
+		MediaContainerWithDecisionStreamTypeSubtitle,
+	}
+}
 func (e *MediaContainerWithDecisionStreamType) UnmarshalJSON(data []byte) error {
 	var v int
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -550,6 +599,14 @@ const (
 
 func (e MediaContainerWithDecisionTimed2) ToPointer() *MediaContainerWithDecisionTimed2 {
 	return &e
+}
+
+// MediaContainerWithDecisionTimed2Values returns every known MediaContainerWithDecisionTimed2 value in schema order.
+func MediaContainerWithDecisionTimed2Values() []MediaContainerWithDecisionTimed2 {
+	return []MediaContainerWithDecisionTimed2{
+		MediaContainerWithDecisionTimed2Zero,
+		MediaContainerWithDecisionTimed2One,
+	}
 }
 func (e *MediaContainerWithDecisionTimed2) UnmarshalJSON(data []byte) error {
 	var v string
@@ -647,6 +704,14 @@ const (
 
 func (e MediaContainerWithDecisionTransient2) ToPointer() *MediaContainerWithDecisionTransient2 {
 	return &e
+}
+
+// MediaContainerWithDecisionTransient2Values returns every known MediaContainerWithDecisionTransient2 value in schema order.
+func MediaContainerWithDecisionTransient2Values() []MediaContainerWithDecisionTransient2 {
+	return []MediaContainerWithDecisionTransient2{
+		MediaContainerWithDecisionTransient2Zero,
+		MediaContainerWithDecisionTransient2One,
+	}
 }
 func (e *MediaContainerWithDecisionTransient2) UnmarshalJSON(data []byte) error {
 	var v string
@@ -749,6 +814,18 @@ const (
 func (e MediaContainerWithDecisionDecision) ToPointer() *MediaContainerWithDecisionDecision {
 	return &e
 }
+
+// MediaContainerWithDecisionDecisionValues returns every known MediaContainerWithDecisionDecision value in schema order.
+func MediaContainerWithDecisionDecisionValues() []MediaContainerWithDecisionDecision {
+	return []MediaContainerWithDecisionDecision{
+		MediaContainerWithDecisionDecisionCopy,
+		MediaContainerWithDecisionDecisionTranscode,
+		MediaContainerWithDecisionDecisionBurn,
+		MediaContainerWithDecisionDecisionUnavailable,
+		MediaContainerWithDecisionDecisionIgnore,
+		MediaContainerWithDecisionDecisionNone,
+	}
+}
 func (e *MediaContainerWithDecisionDecision) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -788,6 +865,20 @@ const (
 
 func (e MediaContainerWithDecisionLocation) ToPointer() *MediaContainerWithDecisionLocation {
 	return &e
+}
+
+// MediaContainerWithDecisionLocationValues returns every known MediaContainerWithDecisionLocation value in schema order.
+func MediaContainerWithDecisionLocationValues() []MediaContainerWithDecisionLocation {
+	return []MediaContainerWithDecisionLocation{
+		MediaContainerWithDecisionLocationDirect,
+		MediaContainerWithDecisionLocationSidecarSubs,
+		MediaContainerWithDecisionLocationSegmentsVideo,
+		MediaContainerWithDecisionLocationSegmentsAudio,
+		MediaContainerWithDecisionLocationSegmentsAv,
+		MediaContainerWithDecisionLocationSegmentsSubs,
+		MediaContainerWithDecisionLocationEmbedded,
+		MediaContainerWithDecisionLocationSidecar,
+	}
 }
 func (e *MediaContainerWithDecisionLocation) UnmarshalJSON(data []byte) error {
 	var v string
@@ -1508,6 +1599,15 @@ const (
 func (e Decision) ToPointer() *Decision {
 	return &e
 }
+
+// DecisionValues returns every known Decision value in schema order.
+func DecisionValues() []Decision {
+	return []Decision{
+		DecisionDirectplay,
+		DecisionTranscode,
+		DecisionNone,
+	}
+}
 func (e *Decision) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -1950,6 +2050,14 @@ const (
 func (e MediaContainerWithDecisionSkipChildren2) ToPointer() *MediaContainerWithDecisionSkipChildren2 {
 	return &e
 }
+
+// MediaContainerWithDecisionSkipChildren2Values returns every known MediaContainerWithDecisionSkipChildren2 value in schema order.
+func MediaContainerWithDecisionSkipChildren2Values() []MediaContainerWithDecisionSkipChildren2 {
+	return []MediaContainerWithDecisionSkipChildren2{
+		MediaContainerWithDecisionSkipChildren2Zero,
+		MediaContainerWithDecisionSkipChildren2One,
+	}
+}
 func (e *MediaContainerWithDecisionSkipChildren2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -2047,6 +2155,14 @@ const (
 func (e MediaContainerWithDecisionSkipParent2) ToPointer() *MediaContainerWithDecisionSkipParent2 {
 	return &e
 }
+
+// MediaContainerWithDecisionSkipParent2Values returns every known MediaContainerWithDecisionSkipParent2 value in schema order.
+func MediaContainerWithDecisionSkipParent2Values() []MediaContainerWithDecisionSkipParent2 {
+	return []MediaContainerWithDecisionSkipParent2{
+		MediaContainerWithDecisionSkipParent2Zero,
+		MediaContainerWithDecisionSkipParent2One,
+	}
+}
 func (e *MediaContainerWithDecisionSkipParent2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -2132,6 +2248,111 @@ func (u MediaContainerWithDecisionSkipParent) MarshalJSON() ([]byte, error) {
 	}
 
 	return nil, errors.New("could not marshal union type MediaContainerWithDecisionSkipParent: all fields are null")
+}
+
+type MediaContainerWithDecisionUseOriginalTitle2 string
+
+const (
+	MediaContainerWithDecisionUseOriginalTitle2Zero MediaContainerWithDecisionUseOriginalTitle2 = "0"
+	MediaContainerWithDecisionUseOriginalTitle2One  MediaContainerWithDecisionUseOriginalTitle2 = "1"
+)
+
+func (e MediaContainerWithDecisionUseOriginalTitle2) ToPointer() *MediaContainerWithDecisionUseOriginalTitle2 {
+	return &e
+}
+
+// MediaContainerWithDecisionUseOriginalTitle2Values returns every known MediaContainerWithDecisionUseOriginalTitle2 value in schema order.
+func MediaContainerWithDecisionUseOriginalTitle2Values() []MediaContainerWithDecisionUseOriginalTitle2 {
+	return []MediaContainerWithDecisionUseOriginalTitle2{
+		MediaContainerWithDecisionUseOriginalTitle2Zero,
+		MediaContainerWithDecisionUseOriginalTitle2One,
+	}
+}
+func (e *MediaContainerWithDecisionUseOriginalTitle2) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "0":
+		fallthrough
+	case "1":
+		*e = MediaContainerWithDecisionUseOriginalTitle2(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for MediaContainerWithDecisionUseOriginalTitle2: %v", v)
+	}
+}
+
+type MediaContainerWithDecisionUseOriginalTitleType string
+
+const (
+	MediaContainerWithDecisionUseOriginalTitleTypeBoolean                                     MediaContainerWithDecisionUseOriginalTitleType = "boolean"
+	MediaContainerWithDecisionUseOriginalTitleTypeMediaContainerWithDecisionUseOriginalTitle2 MediaContainerWithDecisionUseOriginalTitleType = "MediaContainerWithDecision_useOriginalTitle_2"
+)
+
+// MediaContainerWithDecisionUseOriginalTitle - Whether to display the original title. Plex may return a boolean or the string '0' (false) or '1' (true).
+type MediaContainerWithDecisionUseOriginalTitle struct {
+	Boolean                                     *bool                                        `queryParam:"inline" union:"member"`
+	MediaContainerWithDecisionUseOriginalTitle2 *MediaContainerWithDecisionUseOriginalTitle2 `queryParam:"inline" union:"member"`
+
+	Type MediaContainerWithDecisionUseOriginalTitleType
+}
+
+func CreateMediaContainerWithDecisionUseOriginalTitleBoolean(boolean bool) MediaContainerWithDecisionUseOriginalTitle {
+	typ := MediaContainerWithDecisionUseOriginalTitleTypeBoolean
+
+	return MediaContainerWithDecisionUseOriginalTitle{
+		Boolean: &boolean,
+		Type:    typ,
+	}
+}
+
+func CreateMediaContainerWithDecisionUseOriginalTitleMediaContainerWithDecisionUseOriginalTitle2(mediaContainerWithDecisionUseOriginalTitle2 MediaContainerWithDecisionUseOriginalTitle2) MediaContainerWithDecisionUseOriginalTitle {
+	typ := MediaContainerWithDecisionUseOriginalTitleTypeMediaContainerWithDecisionUseOriginalTitle2
+
+	return MediaContainerWithDecisionUseOriginalTitle{
+		MediaContainerWithDecisionUseOriginalTitle2: &mediaContainerWithDecisionUseOriginalTitle2,
+		Type: typ,
+	}
+}
+
+func (u *MediaContainerWithDecisionUseOriginalTitle) UnmarshalJSON(data []byte) (err error) {
+	previous := *u
+	*u = MediaContainerWithDecisionUseOriginalTitle{}
+	defer func() {
+		if err != nil {
+			*u = previous
+		}
+	}()
+
+	var boolean bool = false
+	if err := utils.UnmarshalJSON(data, &boolean, "", true, nil); err == nil {
+		u.Boolean = &boolean
+		u.Type = MediaContainerWithDecisionUseOriginalTitleTypeBoolean
+		return nil
+	}
+
+	var mediaContainerWithDecisionUseOriginalTitle2 MediaContainerWithDecisionUseOriginalTitle2 = MediaContainerWithDecisionUseOriginalTitle2("")
+	if err := utils.UnmarshalJSON(data, &mediaContainerWithDecisionUseOriginalTitle2, "", true, nil); err == nil {
+		u.MediaContainerWithDecisionUseOriginalTitle2 = &mediaContainerWithDecisionUseOriginalTitle2
+		u.Type = MediaContainerWithDecisionUseOriginalTitleTypeMediaContainerWithDecisionUseOriginalTitle2
+		return nil
+	}
+
+	return fmt.Errorf("could not unmarshal `%s` into any supported union types for MediaContainerWithDecisionUseOriginalTitle", string(data))
+}
+
+func (u MediaContainerWithDecisionUseOriginalTitle) MarshalJSON() ([]byte, error) {
+	if u.Boolean != nil {
+		return utils.MarshalJSON(u.Boolean, "", true)
+	}
+
+	if u.MediaContainerWithDecisionUseOriginalTitle2 != nil {
+		return utils.MarshalJSON(u.MediaContainerWithDecisionUseOriginalTitle2, "", true)
+	}
+
+	return nil, errors.New("could not marshal union type MediaContainerWithDecisionUseOriginalTitle: all fields are null")
 }
 
 // MediaContainerWithDecisionMetadata - Items in a library are referred to as "metadata items." These metadata items are distinct from "media items" which represent actual instances of media that can be consumed. Consider a TV library that has a single video file in it for a particular episode of a show. The library has a single media item, but it has three metadata items: one for the show, one for the season, and one for the episode. Consider a movie library that has two video files in it: the same movie, but two different resolutions. The library has a single metadata item for the movie, but that metadata item has two media items, one for each resolution. Additionally a "media item" will have one or more "media parts" where the the parts are intended to be watched together, such as a CD1 and CD2 parts of the same movie.
@@ -2288,8 +2509,8 @@ type MediaContainerWithDecisionMetadata struct {
 	TitleSort *string `json:"titleSort,omitempty"`
 	// In units of seconds since the epoch, returns the time at which the item was last changed (e.g. had its metadata updated).
 	UpdatedAt *int64 `json:"updatedAt,omitempty"`
-	// Whether to display the original title.
-	UseOriginalTitle *bool `json:"useOriginalTitle,omitempty"`
+	// Whether to display the original title. Plex may return a boolean or the string '0' (false) or '1' (true).
+	UseOriginalTitle *MediaContainerWithDecisionUseOriginalTitle `json:"useOriginalTitle,omitempty"`
 	// When the user has rated an item, this contains the user rating
 	UserRating *float32 `json:"userRating,omitempty"`
 	// When a users has completed watched or listened to an item, this attribute contains the number of consumptions.
@@ -2861,7 +3082,7 @@ func (m *MediaContainerWithDecisionMetadata) GetUpdatedAt() *int64 {
 	return m.UpdatedAt
 }
 
-func (m *MediaContainerWithDecisionMetadata) GetUseOriginalTitle() *bool {
+func (m *MediaContainerWithDecisionMetadata) GetUseOriginalTitle() *MediaContainerWithDecisionUseOriginalTitle {
 	if m == nil {
 		return nil
 	}

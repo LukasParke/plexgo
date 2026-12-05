@@ -31,6 +31,14 @@ const (
 func (e SkipChildren2) ToPointer() *SkipChildren2 {
 	return &e
 }
+
+// SkipChildren2Values returns every known SkipChildren2 value in schema order.
+func SkipChildren2Values() []SkipChildren2 {
+	return []SkipChildren2{
+		SkipChildren2Zero,
+		SkipChildren2One,
+	}
+}
 func (e *SkipChildren2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -128,6 +136,14 @@ const (
 func (e SkipParent2) ToPointer() *SkipParent2 {
 	return &e
 }
+
+// SkipParent2Values returns every known SkipParent2 value in schema order.
+func SkipParent2Values() []SkipParent2 {
+	return []SkipParent2{
+		SkipParent2Zero,
+		SkipParent2One,
+	}
+}
 func (e *SkipParent2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -213,6 +229,111 @@ func (u SkipParent) MarshalJSON() ([]byte, error) {
 	}
 
 	return nil, errors.New("could not marshal union type SkipParent: all fields are null")
+}
+
+type UseOriginalTitle2 string
+
+const (
+	UseOriginalTitle2Zero UseOriginalTitle2 = "0"
+	UseOriginalTitle2One  UseOriginalTitle2 = "1"
+)
+
+func (e UseOriginalTitle2) ToPointer() *UseOriginalTitle2 {
+	return &e
+}
+
+// UseOriginalTitle2Values returns every known UseOriginalTitle2 value in schema order.
+func UseOriginalTitle2Values() []UseOriginalTitle2 {
+	return []UseOriginalTitle2{
+		UseOriginalTitle2Zero,
+		UseOriginalTitle2One,
+	}
+}
+func (e *UseOriginalTitle2) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "0":
+		fallthrough
+	case "1":
+		*e = UseOriginalTitle2(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for UseOriginalTitle2: %v", v)
+	}
+}
+
+type UseOriginalTitleType string
+
+const (
+	UseOriginalTitleTypeBoolean           UseOriginalTitleType = "boolean"
+	UseOriginalTitleTypeUseOriginalTitle2 UseOriginalTitleType = "useOriginalTitle_2"
+)
+
+// UseOriginalTitle - Whether to display the original title. Plex may return a boolean or the string '0' (false) or '1' (true).
+type UseOriginalTitle struct {
+	Boolean           *bool              `queryParam:"inline" union:"member"`
+	UseOriginalTitle2 *UseOriginalTitle2 `queryParam:"inline" union:"member"`
+
+	Type UseOriginalTitleType
+}
+
+func CreateUseOriginalTitleBoolean(boolean bool) UseOriginalTitle {
+	typ := UseOriginalTitleTypeBoolean
+
+	return UseOriginalTitle{
+		Boolean: &boolean,
+		Type:    typ,
+	}
+}
+
+func CreateUseOriginalTitleUseOriginalTitle2(useOriginalTitle2 UseOriginalTitle2) UseOriginalTitle {
+	typ := UseOriginalTitleTypeUseOriginalTitle2
+
+	return UseOriginalTitle{
+		UseOriginalTitle2: &useOriginalTitle2,
+		Type:              typ,
+	}
+}
+
+func (u *UseOriginalTitle) UnmarshalJSON(data []byte) (err error) {
+	previous := *u
+	*u = UseOriginalTitle{}
+	defer func() {
+		if err != nil {
+			*u = previous
+		}
+	}()
+
+	var boolean bool = false
+	if err := utils.UnmarshalJSON(data, &boolean, "", true, nil); err == nil {
+		u.Boolean = &boolean
+		u.Type = UseOriginalTitleTypeBoolean
+		return nil
+	}
+
+	var useOriginalTitle2 UseOriginalTitle2 = UseOriginalTitle2("")
+	if err := utils.UnmarshalJSON(data, &useOriginalTitle2, "", true, nil); err == nil {
+		u.UseOriginalTitle2 = &useOriginalTitle2
+		u.Type = UseOriginalTitleTypeUseOriginalTitle2
+		return nil
+	}
+
+	return fmt.Errorf("could not unmarshal `%s` into any supported union types for UseOriginalTitle", string(data))
+}
+
+func (u UseOriginalTitle) MarshalJSON() ([]byte, error) {
+	if u.Boolean != nil {
+		return utils.MarshalJSON(u.Boolean, "", true)
+	}
+
+	if u.UseOriginalTitle2 != nil {
+		return utils.MarshalJSON(u.UseOriginalTitle2, "", true)
+	}
+
+	return nil, errors.New("could not marshal union type UseOriginalTitle: all fields are null")
 }
 
 // Metadata - Items in a library are referred to as "metadata items." These metadata items are distinct from "media items" which represent actual instances of media that can be consumed. Consider a TV library that has a single video file in it for a particular episode of a show. The library has a single media item, but it has three metadata items: one for the show, one for the season, and one for the episode. Consider a movie library that has two video files in it: the same movie, but two different resolutions. The library has a single metadata item for the movie, but that metadata item has two media items, one for each resolution. Additionally a "media item" will have one or more "media parts" where the the parts are intended to be watched together, such as a CD1 and CD2 parts of the same movie.
@@ -369,8 +490,8 @@ type Metadata struct {
 	TitleSort *string `json:"titleSort,omitempty"`
 	// In units of seconds since the epoch, returns the time at which the item was last changed (e.g. had its metadata updated).
 	UpdatedAt *int64 `json:"updatedAt,omitempty"`
-	// Whether to display the original title.
-	UseOriginalTitle *bool `json:"useOriginalTitle,omitempty"`
+	// Whether to display the original title. Plex may return a boolean or the string '0' (false) or '1' (true).
+	UseOriginalTitle *UseOriginalTitle `json:"useOriginalTitle,omitempty"`
 	// When the user has rated an item, this contains the user rating
 	UserRating *float32 `json:"userRating,omitempty"`
 	// When a users has completed watched or listened to an item, this attribute contains the number of consumptions.
@@ -942,7 +1063,7 @@ func (m *Metadata) GetUpdatedAt() *int64 {
 	return m.UpdatedAt
 }
 
-func (m *Metadata) GetUseOriginalTitle() *bool {
+func (m *Metadata) GetUseOriginalTitle() *UseOriginalTitle {
 	if m == nil {
 		return nil
 	}

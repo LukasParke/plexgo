@@ -134,6 +134,14 @@ const (
 func (e Shuffle) ToPointer() *Shuffle {
 	return &e
 }
+
+// ShuffleValues returns every known Shuffle value in schema order.
+func ShuffleValues() []Shuffle {
+	return []Shuffle{
+		ShuffleZero,
+		ShuffleOne,
+	}
+}
 func (e *Shuffle) UnmarshalJSON(data []byte) error {
 	var v int64
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -161,6 +169,15 @@ const (
 
 func (e Repeat) ToPointer() *Repeat {
 	return &e
+}
+
+// RepeatValues returns every known Repeat value in schema order.
+func RepeatValues() []Repeat {
+	return []Repeat{
+		RepeatZero,
+		RepeatOne,
+		RepeatTwo,
+	}
 }
 func (e *Repeat) UnmarshalJSON(data []byte) error {
 	var v int64

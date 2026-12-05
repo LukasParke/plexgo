@@ -21,6 +21,15 @@ const (
 func (e Flavor) ToPointer() *Flavor {
 	return &e
 }
+
+// FlavorValues returns every known Flavor value in schema order.
+func FlavorValues() []Flavor {
+	return []Flavor{
+		FlavorZero,
+		FlavorOne,
+		FlavorTwo,
+	}
+}
 func (e *Flavor) UnmarshalJSON(data []byte) error {
 	var v int64
 	if err := json.Unmarshal(data, &v); err != nil {

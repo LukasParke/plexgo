@@ -135,6 +135,15 @@ const (
 func (e Location) ToPointer() *Location {
 	return &e
 }
+
+// LocationValues returns every known Location value in schema order.
+func LocationValues() []Location {
+	return []Location{
+		LocationLan,
+		LocationWan,
+		LocationCellular,
+	}
+}
 func (e *Location) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -164,6 +173,15 @@ const (
 
 func (e QueryParamProtocol) ToPointer() *QueryParamProtocol {
 	return &e
+}
+
+// QueryParamProtocolValues returns every known QueryParamProtocol value in schema order.
+func QueryParamProtocolValues() []QueryParamProtocol {
+	return []QueryParamProtocol{
+		QueryParamProtocolHTTP,
+		QueryParamProtocolHls,
+		QueryParamProtocolDash,
+	}
 }
 func (e *QueryParamProtocol) UnmarshalJSON(data []byte) error {
 	var v string
@@ -198,6 +216,19 @@ const (
 
 func (e Subtitles) ToPointer() *Subtitles {
 	return &e
+}
+
+// SubtitlesValues returns every known Subtitles value in schema order.
+func SubtitlesValues() []Subtitles {
+	return []Subtitles{
+		SubtitlesAuto,
+		SubtitlesBurn,
+		SubtitlesNone,
+		SubtitlesSidecar,
+		SubtitlesEmbedded,
+		SubtitlesSegmented,
+		SubtitlesUnknown,
+	}
 }
 func (e *Subtitles) UnmarshalJSON(data []byte) error {
 	var v string

@@ -2,7 +2,7 @@
 
 package plexgo
 
-// Generated from OpenAPI doc version 1.1.1 and generator version 2.948.4
+// Generated from OpenAPI doc version 1.1.1 and generator version 2.969.7
 
 import (
 	"context"
@@ -424,11 +424,11 @@ func WithTimeout(timeout time.Duration) SDKOption {
 // New creates a new instance of the SDK with the provided options
 func New(opts ...SDKOption) *PlexAPI {
 	sdk := &PlexAPI{
-		SDKVersion: "0.30.2",
+		SDKVersion: "0.30.3",
 		sdkConfiguration: config.SDKConfiguration{
-			UserAgent:         "speakeasy-sdk/go 0.30.2 2.948.4 1.1.1 github.com/LukeHagar/plexgo",
-			SDKVersion:        "0.30.2",
-			GenVersion:        "2.948.4",
+			UserAgent:         "speakeasy-sdk/go 0.30.3 2.969.7 1.1.1 github.com/LukeHagar/plexgo",
+			SDKVersion:        "0.30.3",
+			GenVersion:        "2.969.7",
 			OpenAPIDocVersion: "1.1.1",
 			Globals:           globals.Globals{},
 			ServerList:        ServerList,
